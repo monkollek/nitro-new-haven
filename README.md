@@ -2,6 +2,10 @@
 
 Ride a rocket wheelchair round the New Haven Green. A 3D browser game built from public map data.
 
+![The trailer, 20 seconds, no sound. The camera glides down from the sky to a rider in a teal rocket wheelchair. They cruise along College Street, fire blue nitro flames, blast down Cedar Street at 45 mph and spin a smoky donut. The last line reads: Still can't climb a curb.](docs/images/trailer/trailer.gif)
+
+*Filmed in the real game, with the haze cleared for the opening and a few parked cars taken out of the way. It moves fast, so look away if motion on screen makes you feel sick.*
+
 **Status: Pass 0 is finished, and step 1 of Pass 1, now with photo ground and sky, leafy trees, windows, brick and stone, street fixtures, road markings, landmarks and Old Campus, is built and waiting for review. So is College Street from Chapel down to Congress Avenue, the first piece of step 2, with its two theaters and two towers modelled. Approved so far: the cars, the trees and fall colours, the worn road and sidewalk, nitro at 45 mph, the block round the medical school with Sterling Hall of Medicine and four more of its buildings modelled, the block of the Anlyan Center beside it, and York Street up to Elm Street with Elm Street back to College Street, with four well-known buildings there modelled.** You can ride the full loop round the Green: Chapel, Church, Elm and College Streets, plus Temple Street, the paths of the Green about 650 m of College Street to the south, and a second loop from there by Congress Avenue, Cedar Street, York Street and South Frontage Road, with a third one round Gilbert Street and Howard Avenue. York Street and Elm Street close one long loop round all of it. It is built from public map data and loads in pieces as you ride. What comes next is in [docs/pass-1-plan.md](docs/pass-1-plan.md). Speed results are in [docs/performance.md](docs/performance.md). The map check from M0 is in [docs/coverage.md](docs/coverage.md). New here? [How this city was made](docs/guide/README.md) tells the whole story.
 
 ![Elm Street beside the Green](docs/images/pass-1/step-1/elm-street.jpg)
@@ -76,7 +80,7 @@ Add `?yard` to the address for the test yard. `npm run single` makes a double-cl
 
 ## The trailer
 
-`http://localhost:5173/?trailer` sets the game up for filming. It shows a still picture until it is told to play, and it is not in the finished game. Every camera position, time, key and line of text is in `src/trailer/shots.ts`, with a note beside each number. The plan is in `docs/images/trailer/storyboard.jpg`.
+`http://localhost:5173/?trailer` sets the game up for filming. It shows a still picture until it is told to play, and it is not in the finished game. Every camera position, time, key and line of text is in `src/trailer/shots.ts`, with a note beside each number. The plan is in `docs/images/trailer/storyboard.jpg`. The small finished GIF is `docs/images/trailer/trailer.gif`.
 
 To render it again, start the game with `npm run dev`. Then, in a second Terminal window in this folder:
 

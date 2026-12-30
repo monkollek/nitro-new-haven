@@ -1,0 +1,11 @@
+{
+ "id": "override-south-chapel-overhang",
+ "where": "South side of Chapel Street, Temple Street to Church Street",
+ "why": "The building outline reaches almost to the kerb and OpenStreetMap draws the sidewalk under it. The owner thinks the building overhangs the sidewalk, and the chair may ride under it (decision 18). Lidar shows a roof about 10 m above the sidewalk.",
+ "date": "2026-12-25",
+ "osm_sidewalk_between": ["Temple Street", "Church Street"],
+ "wall_behind_walk_line_m": 2.5,
+ "underside_height_m": 4.5,
+ "status": "guessed",
+ "guessed": ["the position of the ground-floor wall", "the height of the underside", "that there are no columns"]
+}

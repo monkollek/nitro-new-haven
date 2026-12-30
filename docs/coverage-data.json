@@ -1,0 +1,516 @@
+{
+ "buildings": {
+  "state_outlines": 147,
+  "state_area_m2": 299162,
+  "state_outlines_invalid": 1,
+  "state_with_holes": 7,
+  "state_measured_height_3d": 147,
+  "height_check_within_1m": 133,
+  "height_check_median_diff_m": -0.2,
+  "height_check_worst": [
+   [
+    25.5,
+    67.5,
+    85.4,
+    3502,
+    41.309966,
+    -72.92229
+   ],
+   [
+    37.5,
+    50.9,
+    66.0,
+    3911,
+    41.309391,
+    -72.921723
+   ],
+   [
+    7.9,
+    15.1,
+    9.2,
+    206,
+    41.31003,
+    -72.924788
+   ],
+   [
+    4.8,
+    10.1,
+    4.8,
+    25,
+    41.308025,
+    -72.931423
+   ],
+   [
+    9.5,
+    12.7,
+    19.4,
+    3192,
+    41.307967,
+    -72.922146
+   ],
+   [
+    42.5,
+    44.9,
+    47.8,
+    1869,
+    41.309504,
+    -72.922851
+   ],
+   [
+    92.9,
+    94.8,
+    113.5,
+    1827,
+    41.306939,
+    -72.924324
+   ],
+   [
+    11.4,
+    13.2,
+    20.5,
+    1428,
+    41.306337,
+    -72.931137
+   ]
+  ],
+  "height_quantiles_m": [
+   2.9,
+   10.4,
+   13.8,
+   17.5,
+   92.9
+  ],
+  "ground_fall_across_building_max_m": 5.6,
+  "osm_outlines": 305,
+  "osm_with_height_or_storeys": 46,
+  "osm_measured_height_3d": 294,
+  "osm_buildings_per_state_outline": {
+   "0": 10,
+   "1": 81,
+   "2": 29,
+   "3": 10,
+   "4": 7,
+   "5": 4,
+   "7": 1,
+   "8": 2,
+   "11": 1,
+   "13": 1,
+   "14": 1
+  },
+  "paved_layer_building_pieces": 1276,
+  "paved_layer_pieces_over_10m2": 1169,
+  "paved_layer_pieces_measured_height_3d": 1084,
+  "paved_layer_pieces_height_from_lidar_surface": 1132,
+  "chapel_paved_layer_pieces": 45,
+  "in_osm_but_not_state": [
+   {
+    "osm": "w1160590729",
+    "name": "Anthem at Square 10",
+    "area_m2": 3142,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 0.4,
+    "kind": "apartments",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.302658,
+     -72.925223
+    ]
+   },
+   {
+    "osm": "w1319959056",
+    "name": "",
+    "area_m2": 1563,
+    "levels": "4",
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 0.1,
+    "kind": "yes",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.304427,
+     -72.923529
+    ]
+   },
+   {
+    "osm": "w1471989311",
+    "name": "The Estelle",
+    "area_m2": 1410,
+    "levels": "7",
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": -0.5,
+    "kind": "apartments",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.307574,
+     -72.921472
+    ]
+   },
+   {
+    "osm": "w1160590732",
+    "name": "The Archive",
+    "area_m2": 1364,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 0.2,
+    "kind": "apartments",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.305442,
+     -72.92536
+    ]
+   },
+   {
+    "osm": "w364538450",
+    "name": "Bass Library Underground",
+    "area_m2": 986,
+    "levels": null,
+    "start_date": null,
+    "location": "underground",
+    "lidar_height_2023_m": 0.1,
+    "kind": "university",
+    "why": "underground",
+    "at": [
+     41.310591,
+     -72.927578
+    ]
+   },
+   {
+    "osm": "w1160590733",
+    "name": "The Archive II",
+    "area_m2": 566,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 0.5,
+    "kind": "apartments",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.305361,
+     -72.92465
+    ]
+   },
+   {
+    "osm": "w347416244",
+    "name": "Bass Library (North)",
+    "area_m2": 65,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 6.1,
+    "kind": "library",
+    "why": "standing in 2023 but no state outline",
+    "at": [
+     41.310789,
+     -72.927315
+    ]
+   },
+   {
+    "osm": "w364538449",
+    "name": "Bass Library (South)",
+    "area_m2": 45,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 1.4,
+    "kind": "library",
+    "why": "little or nothing there in spring 2023",
+    "at": [
+     41.310428,
+     -72.927612
+    ]
+   },
+   {
+    "osm": "w802073077",
+    "name": "",
+    "area_m2": 23,
+    "levels": null,
+    "start_date": null,
+    "location": null,
+    "lidar_height_2023_m": 7.9,
+    "kind": "yes",
+    "why": "standing in 2023 but no state outline",
+    "at": [
+     41.31099,
+     -72.92791
+    ]
+   }
+  ],
+  "chapel_state_outlines": 9,
+  "chapel_osm_outlines": 20
+ },
+ "churches": [
+  {
+   "name": "United Church on the Green",
+   "roof_m": 15.4,
+   "top_in_3d_model_m": 39.4,
+   "top_in_lidar_m": 42.9
+  },
+  {
+   "name": "Center Church on the Green",
+   "roof_m": 15.6,
+   "top_in_3d_model_m": 44.4,
+   "top_in_lidar_m": 57.1
+  },
+  {
+   "name": "Trinity Episcopal Church",
+   "roof_m": 16.0,
+   "top_in_3d_model_m": 35.6,
+   "top_in_lidar_m": 38.6
+  }
+ ],
+ "sidewalks_all": {
+  "looked": 3296,
+  "osm_pct": 99.0,
+  "state_pct": 92.7,
+  "state_pct_with_other_paving": 94.8,
+  "neither_pct": 0.7,
+  "by_street": {
+   "Broadway": {
+    "metres_of_side": 50,
+    "osm_pct": 70,
+    "state_pct": 70,
+    "neither_m": 15
+   },
+   "Center Street": {
+    "metres_of_side": 250,
+    "osm_pct": 92,
+    "state_pct": 54,
+    "neither_m": 20
+   },
+   "Chapel Street": {
+    "metres_of_side": 1360,
+    "osm_pct": 99,
+    "state_pct": 92,
+    "neither_m": 20
+   },
+   "Church Street": {
+    "metres_of_side": 1340,
+    "osm_pct": 99,
+    "state_pct": 99,
+    "neither_m": 10
+   },
+   "College Street": {
+    "metres_of_side": 1280,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "Court Street": {
+    "metres_of_side": 200,
+    "osm_pct": 100,
+    "state_pct": 90,
+    "neither_m": 0
+   },
+   "Crown Street": {
+    "metres_of_side": 1270,
+    "osm_pct": 100,
+    "state_pct": 94,
+    "neither_m": 0
+   },
+   "Elm Street": {
+    "metres_of_side": 1350,
+    "osm_pct": 99,
+    "state_pct": 99,
+    "neither_m": 10
+   },
+   "Fair Street": {
+    "metres_of_side": 60,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "George Street": {
+    "metres_of_side": 1320,
+    "osm_pct": 100,
+    "state_pct": 87,
+    "neither_m": 0
+   },
+   "Grand Avenue": {
+    "metres_of_side": 90,
+    "osm_pct": 61,
+    "state_pct": 50,
+    "neither_m": 20
+   },
+   "Grove Street": {
+    "metres_of_side": 1120,
+    "osm_pct": 99,
+    "state_pct": 99,
+    "neither_m": 5
+   },
+   "High Street": {
+    "metres_of_side": 910,
+    "osm_pct": 100,
+    "state_pct": 98,
+    "neither_m": 0
+   },
+   "Orange Street": {
+    "metres_of_side": 1290,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "South Orange Street": {
+    "metres_of_side": 30,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "State Street": {
+    "metres_of_side": 1110,
+    "osm_pct": 99,
+    "state_pct": 64,
+    "neither_m": 10
+   },
+   "Temple Street": {
+    "metres_of_side": 1270,
+    "osm_pct": 100,
+    "state_pct": 91,
+    "neither_m": 0
+   },
+   "Tower Parkway": {
+    "metres_of_side": 50,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "Wall Street": {
+    "metres_of_side": 810,
+    "osm_pct": 100,
+    "state_pct": 91,
+    "neither_m": 0
+   },
+   "Whitney Avenue": {
+    "metres_of_side": 30,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   },
+   "York Street": {
+    "metres_of_side": 1270,
+    "osm_pct": 100,
+    "state_pct": 100,
+    "neither_m": 0
+   }
+  }
+ },
+ "sidewalks_chapel": {
+  "looked": 86,
+  "osm_pct": 100.0,
+  "state_pct": 82.6,
+  "state_pct_with_other_paving": 83.7,
+  "neither_pct": 0.0,
+  "by_street": {
+   "Chapel Street": {
+    "metres_of_side": 430,
+    "osm_pct": 100,
+    "state_pct": 83,
+    "neither_m": 0
+   }
+  }
+ },
+ "crossings": {
+  "crossing_lines": 93,
+  "crossing_points": 211,
+  "crossing_points_with_tactile_tag": {
+   "yes": 13,
+   "none": 147,
+   "no": 50,
+   "incorrect": 1
+  },
+  "crossing_types": {
+   "traffic_signals": 111,
+   "marked": 3,
+   "none": 45,
+   "uncontrolled": 34,
+   "unmarked": 18
+  },
+  "ends": 328,
+  "ends_with_kerb": 7,
+  "kerb_values": {
+   "null": 321,
+   "flush": 7
+  },
+  "chapel_ends": 24,
+  "chapel_ends_with_kerb": 0,
+  "steps": 28
+ },
+ "ground": {
+  "cell_m": 0.61,
+  "lowest_m": 0.7,
+  "highest_m": 16.9,
+  "chapel_length_m": 278,
+  "chapel_heights_every_10m": [
+   12.21,
+   12.12,
+   11.9,
+   11.71,
+   11.48,
+   11.16,
+   10.85,
+   10.53,
+   10.17,
+   9.81,
+   9.49,
+   9.13,
+   8.76,
+   8.41,
+   8.11,
+   7.83,
+   7.59,
+   7.44,
+   7.31,
+   7.19,
+   7.06,
+   6.97,
+   6.87,
+   6.78,
+   6.7,
+   6.64,
+   6.55,
+   6.47
+  ],
+  "chapel_steepest_10m_pct": 3.7,
+  "kerb_profile_offsets_m": [
+   -1.5,
+   -1.2,
+   -0.9,
+   -0.6,
+   -0.3,
+   0.0,
+   0.3,
+   0.6,
+   0.9,
+   1.2,
+   1.5
+  ],
+  "kerb_profile_m": [
+   0.125,
+   0.116,
+   0.106,
+   0.089,
+   0.061,
+   0.023,
+   -0.008,
+   -0.021,
+   -0.018,
+   -0.01,
+   0.0
+  ],
+  "kerb_edges": 6111,
+  "kerb_step_median_m": 0.125,
+  "kerb_step_quartiles_m": [
+   0.082,
+   0.163
+  ]
+ },
+ "trees": {
+  "osm_in_area": 316,
+  "osm_on_green": 80,
+  "lidar_tree_tops_on_green_estimate": 145,
+  "osm_on_chapel": 42
+ }
+}

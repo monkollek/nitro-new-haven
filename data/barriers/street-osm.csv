@@ -1,0 +1,45 @@
+id,lat,lon,type,height_m,source,date,photo,status,note
+fence-w230910657,41.309422,-72.929065,fence,,OpenStreetMap,2026-12-25,,mapped,"48 m; drawn 2.4 m high, which is guessed"
+fence-w232590376,41.30298,-72.932379,fence,,OpenStreetMap,2026-12-25,,mapped,"40 m; drawn 1.0 m high, which is guessed"
+fence-w249130465,41.301029,-72.934956,fence,,OpenStreetMap,2026-12-25,,mapped,"63 m; drawn 1.0 m high, which is guessed"
+fence-w289321802,41.307633,-72.924775,fence,,OpenStreetMap,2026-12-25,,mapped,"130 m; drawn 1.0 m high, which is guessed"
+fence-w289321808,41.306742,-72.925417,fence,,OpenStreetMap,2026-12-25,,mapped,"78 m; drawn 1.0 m high, which is guessed"
+fence-w289321813,41.307754,-72.928185,fence,,OpenStreetMap,2026-12-25,,mapped,"97 m; drawn 1.0 m high, which is guessed"
+fence-w289321814,41.308414,-72.924883,fence,,OpenStreetMap,2026-12-25,,mapped,"89 m; drawn 1.0 m high, which is guessed"
+fence-w289321815,41.3065,-72.926393,fence,,OpenStreetMap,2026-12-25,,mapped,"64 m; drawn 1.0 m high, which is guessed"
+fence-w289321820,41.30684,-72.927325,fence,,OpenStreetMap,2026-12-25,,mapped,"42 m; drawn 1.0 m high, which is guessed"
+fence-w289321824,41.308999,-72.926264,fence,,OpenStreetMap,2026-12-25,,mapped,"138 m; drawn 1.0 m high, which is guessed"
+fence-w290774347,41.302412,-72.933691,fence,,OpenStreetMap,2026-12-25,,mapped,"35 m; drawn 1.0 m high, which is guessed"
+fence-w290774348,41.302802,-72.933897,fence,,OpenStreetMap,2026-12-25,,mapped,"39 m; drawn 1.0 m high, which is guessed"
+fence-w292123745,41.306263,-72.930017,fence,,OpenStreetMap,2026-12-25,,mapped,"4 m; drawn 1.0 m high, which is guessed"
+fence-w292123750,41.307122,-72.927982,fence,,OpenStreetMap,2026-12-25,,mapped,"79 m; drawn 1.0 m high, which is guessed"
+fence-w293802319,41.307899,-72.92847,fence,,OpenStreetMap,2026-12-25,,mapped,"5 m; drawn 2.7 m high, which is guessed"
+fence-w293802320,41.307793,-72.929439,fence,,OpenStreetMap,2026-12-25,,mapped,"22 m; drawn 2.7 m high, which is guessed"
+fence-w768257597,41.307982,-72.926816,fence,,OpenStreetMap,2026-12-25,,mapped,"22 m; drawn 1.0 m high, which is guessed"
+fence-w768257598,41.308002,-72.926865,fence,,OpenStreetMap,2026-12-25,,mapped,"15 m; drawn 1.0 m high, which is guessed"
+fence-w845910610,41.308723,-72.927464,fence,,OpenStreetMap,2026-12-25,,mapped,"140 m; drawn 1.0 m high, which is guessed"
+fence-w1344490319,41.307653,-72.92913,fence,,OpenStreetMap,2026-12-25,,mapped,"3 m; drawn 2.7 m high, which is guessed"
+statue-n2217015342,41.308256,-72.928654,statue,,OpenStreetMap,2026-12-26,,mapped,size guessed
+statue-n2217015443,41.308785,-72.928905,statue,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497794,41.309532,-72.928914,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497795,41.309302,-72.9291,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.2 m off the path
+bench-n2789497799,41.309609,-72.928142,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+lamp-n2789497801,41.309437,-72.928893,lamp,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497802,41.309363,-72.929003,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.4 m off the path
+lamp-n2789497808,41.309316,-72.928678,lamp,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497811,41.309567,-72.928028,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497814,41.30938,-72.929047,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.3 m off the path
+bench-n2789497820,41.309581,-72.928066,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+lamp-n2789497822,41.309504,-72.92854,lamp,,OpenStreetMap,2026-12-26,,mapped,size guessed
+statue-n2789497823,41.309197,-72.928989,statue,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789497824,41.309293,-72.92906,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.6 m off the path
+bench-n2789498823,41.308108,-72.929267,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 1.1 m off the path
+bench-n2789498825,41.308907,-72.92907,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.4 m off the path
+bench-n2789498826,41.308812,-72.929131,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789498828,41.308061,-72.929149,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed; moved 0.7 m off the path
+bench-n2789498830,41.309038,-72.929066,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789764089,41.309673,-72.92861,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+bench-n2789764091,41.309747,-72.928549,bench,,OpenStreetMap,2026-12-26,,mapped,size guessed
+stairs-w239142152,41.304616,-72.934339,stairs,0.82,OpenStreetMap; height from lidar 2023,2026-12-25,,mapped,"drawn 2.4 m wide, which is guessed"
+stairs-w1344490320,41.309269,-72.927392,stairs,2.03,OpenStreetMap; height from lidar 2023,2026-12-25,,mapped,"drawn 2.4 m wide, which is guessed"
+stairs-w1344490322,41.309608,-72.927717,stairs,1.37,OpenStreetMap; height from lidar 2023,2026-12-25,,mapped,"drawn 2.4 m wide, which is guessed"

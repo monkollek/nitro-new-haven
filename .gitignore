@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-single/
+.venv/
+__pycache__/
+.DS_Store
+data/raw/
+data/build/
+*.bundle
+play/*
+!play/nitro-m1.html
+!play/THIRD-PARTY-LICENSES.txt
+data/raw-archive/
+*.jsonl
+*-private/
+transcripts/
+# The finished trailer is large, and every version would stay in the history for good
+/trailer/

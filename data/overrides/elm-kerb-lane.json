@@ -1,0 +1,26 @@
+{
+ "id": "override-elm-kerb-lane",
+ "where": "South side of Elm Street beside the Green, College Street to Temple Street",
+ "why": "The state's paved surfaces leave a strip 3 m wide here empty, which we would draw as grass. OpenStreetMap maps parking spaces on part of it, and lidar shows the gutter and the kerb on its far side, in line with the rest of Elm Street. So it is road.",
+ "date": "2026-12-25",
+ "status": "mapped",
+ "kind": "road",
+ "outline_m": [
+  [
+   -41.84,
+   -129.22
+  ],
+  [
+   35.73,
+   -85.6
+  ],
+  [
+   33.7,
+   -81.98
+  ],
+  [
+   -43.88,
+   -125.61
+  ]
+ ]
+}

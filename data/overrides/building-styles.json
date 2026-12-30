@@ -1,0 +1,141 @@
+{
+ "about": "Corrections to building fronts, by building ID. Each may have: style, floors, wall (material and colour), seen (the year of the photograph that shows the wall), why, date, and status \"confirmed\" if someone saw it in person or in a dated photo.",
+ "styles": ["plain", "old shops", "old tall", "modern", "tower", "college", "public", "house"],
+ "buildings": {
+  "b-289403-204791": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289437-204796": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289487-204768": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289383-204795": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289398-204807": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289392-204811": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289343-204849": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289405-204835": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "override-garage-deck-1": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "override-garage-deck-2": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "override-garage-deck-3": {
+   "style": "plain",
+   "why": "The map calls it the Air Rights Garage. The state lists it by its owner, so it had office windows. Like the other parking garages, it has none"
+  },
+  "b-289810-204958": {
+   "style": "modern",
+   "why": "a newer foyer in front of the theatre (1984 record). The record does not say what it is made of"
+  },
+  "b-289651-204666": {
+   "style": "tower",
+   "why": "101 College Street, too new for the state's age records"
+  },
+  "b-289678-204644": {
+   "style": "tower",
+   "why": "101 College Street, too new for the state's age records"
+  },
+  "b-289650-204657": {
+   "style": "tower",
+   "why": "101 College Street, too new for the state's age records"
+  },
+  "b-289645-204646": {
+   "style": "tower",
+   "why": "101 College Street, too new for the state's age records"
+  },
+  "b-289704-204625": {
+   "style": "tower",
+   "why": "101 College Street, too new for the state's age records"
+  },
+  "b-289391-204616": {
+   "wall": ["brick", "#8e5547"],
+   "why": "Sterling Hall of Medicine. The brick wings show in photographs of 2012 and 2024. That these further pieces are brick too is our guess"
+  },
+  "b-289409-204734": {
+   "wall": ["brick", "#a3776a"],
+   "why": "Harkness Memorial Hall. Red brick in aerial photographs of 2010 and 2011. The exact colour is guessed"
+  },
+  "b-289377-204761": {
+   "wall": ["brick", "#a3776a"],
+   "why": "the low wings of Harkness Hall. Red brick in an aerial photograph of 2010. The exact colour is guessed"
+  },
+  "b-289687-205324": {
+   "wall": ["stone", "#c2b39f"],
+   "seen": 2015,
+   "why": "Branford College. Tan stone in photographs of 2013 and 2015. The exact colour is guessed, a little greyer than Harkness Tower's"
+  },
+  "b-289708-205375": {
+   "wall": ["stone", "#c2b39f"],
+   "seen": 2015,
+   "why": "Saybrook College. Tan stone in a photograph of 2015 from Harkness Tower. The exact colour is guessed"
+  },
+  "b-289636-205233": {
+   "wall": ["stone", "#bba891"],
+   "seen": 2014,
+   "why": "Jonathan Edwards College. Dickinson Hall, on York Street, is tan stone in a photograph of 2014. That the rest of the college is the same is our guess, and so is the exact colour"
+  },
+  "b-289665-205239": {
+   "wall": ["stone", "#957367"],
+   "seen": 2013,
+   "why": "Weir Hall. Red-brown stone in a photograph of 2013. The exact colour is guessed"
+  },
+  "b-289668-205373": {
+   "wall": ["stone", "#b4a693"],
+   "seen": 2025,
+   "why": "Davenport College. The York Street front is tan stone in a photograph of 2025. Its courtyard and back are red brick in photographs of 2011 from the air, but here the whole college follows the street front. The exact colour is guessed"
+  },
+  "b-289660-205348": {
+   "wall": ["stone", "#b4a693"],
+   "why": "a piece of Davenport College's York Street front, which the map leaves unnamed"
+  },
+  "b-289675-205368": {
+   "wall": ["stone", "#b4a693"],
+   "why": "a piece of Davenport College's York Street front, which the map leaves unnamed"
+  },
+  "b-289678-205402": {
+   "wall": ["stone", "#b4a693"],
+   "why": "a piece of Davenport College's York Street front, which the map leaves unnamed"
+  },
+  "b-289758-205433": {
+   "wall": ["stone", "#b6ada0"],
+   "seen": 2023,
+   "why": "Trumbull College. Grey-tan stone in a photograph of 2023. The exact colour is guessed"
+  },
+  "b-289894-205358": {
+   "wall": ["stone", "#bfac92"],
+   "seen": 2012,
+   "why": "Berkeley College. Tan stone in photographs of 2008 and 2012, at Elm and High Streets. The exact colour is guessed"
+  },
+  "b-289915-205476": {
+   "wall": ["stone", "#bfac92"],
+   "why": "a piece of Berkeley College that the map leaves unnamed"
+  },
+  "b-289918-205483": {
+   "wall": ["stone", "#bfac92"],
+   "why": "a piece of Berkeley College that the map leaves unnamed"
+  }
+ }
+}

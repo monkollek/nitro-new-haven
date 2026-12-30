@@ -1,0 +1,26 @@
+{
+ "id": "override-high-street-walk",
+ "where": "High Street north of Elm Street",
+ "why": "The state's paved surfaces call this road. The map says that it is a paved walk, closed to cars, and the 2023 aerial photo shows the sidewalk of Elm Street running straight across it, with no kerb in between.",
+ "date": "2026-12-28",
+ "status": "mapped",
+ "kind": "pavement",
+ "outline_m": [
+  [
+   -234.03,
+   -252.62
+  ],
+  [
+   -214.81,
+   -241.92
+  ],
+  [
+   -142.48,
+   -370.53
+  ],
+  [
+   -161.66,
+   -381.31
+  ]
+ ]
+}

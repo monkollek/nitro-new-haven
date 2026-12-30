@@ -1,0 +1,464 @@
+{
+ "kind": "anlyan block",
+ "about": "The four streets round the block of the Anlyan Center, traced by eye from the state's 2023 aerial photos (data/raw/state/anlyan-photo-*.tif), good to about half a metre, and one or two metres for the trees. Points are [metres from College Street towards Church Street, metres south of Chapel Street]. traced: seen in the photo. faint: only partly seen, mostly in shade. guessed: added by us. Words on the road and bicycle signs are left out.",
+ "source": "Connecticut 2023 aerial photos",
+ "frames_about": "These streets run at an angle, so each has its own line to measure along: from the first point towards the second. The right-hand side is positive.",
+ "frames": {
+  "cedar-south": [
+   [-61.97, 723.03],
+   [-21.33, 756.9]
+  ],
+  "gilbert": [
+   [-21.33, 756.9],
+   [-82.06, 932.36]
+  ],
+  "howard": [
+   [-82.06, 932.36],
+   [-162.67, 844.71]
+  ],
+  "congress-west": [
+   [-61.97, 723.03],
+   [-162.67, 844.71]
+  ]
+ },
+ "two_line_crossings_about": "Crossings within 20 m of these points are two painted lines in the photo, in the list below, and not stripes.",
+ "two_line_crossings": [
+  [-21.33, 756.9],
+  [-82.06, 932.36],
+  [-162.67, 844.71]
+ ],
+ "crossings": [],
+ "lines": [
+  {
+   "id": "gilbert-cedar-crossing-1",
+   "look": "crossing",
+   "from": [-16.92, 764.35],
+   "to": [-22.82, 760.29],
+   "status": "traced"
+  },
+  {
+   "id": "gilbert-cedar-crossing-2",
+   "look": "crossing",
+   "from": [-21.77, 765.52],
+   "to": [-27.38, 760.94],
+   "status": "traced"
+  },
+  {
+   "id": "gilbert-howard-crossing-1",
+   "look": "crossing",
+   "from": [-75.8, 923.07],
+   "to": [-85.71, 914.51],
+   "status": "traced"
+  },
+  {
+   "id": "gilbert-howard-crossing-2",
+   "look": "crossing",
+   "from": [-74.67, 919.72],
+   "to": [-80.13, 914.96],
+   "status": "traced"
+  },
+  {
+   "id": "gilbert-stop",
+   "look": "stop",
+   "from": [-73.47, 916.44],
+   "to": [-79.53, 914.13],
+   "status": "traced"
+  },
+  {
+   "id": "howard-centre-1",
+   "look": "double yellow",
+   "from": [-70.43, 946.11],
+   "to": [-82.93, 931.79],
+   "status": "traced"
+  },
+  {
+   "id": "howard-centre-0",
+   "look": "double yellow",
+   "from": [-52.34, 966.16],
+   "to": [-70.43, 946.11],
+   "status": "guessed"
+  },
+  {
+   "id": "howard-centre-2-1",
+   "look": "double yellow",
+   "from": [-87.69, 926.39],
+   "to": [-106.42, 904.76],
+   "status": "traced"
+  },
+  {
+   "id": "howard-centre-2-2",
+   "look": "double yellow",
+   "from": [-106.42, 904.76],
+   "to": [-122.54, 888.34],
+   "status": "traced"
+  },
+  {
+   "id": "howard-centre-2-3",
+   "look": "double yellow",
+   "from": [-122.54, 888.34],
+   "to": [-149.37, 857.85],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-1",
+   "look": "solid",
+   "from": [-74.22, 949.6],
+   "to": [-98.33, 921.91],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-2",
+   "look": "solid",
+   "from": [-98.33, 921.91],
+   "to": [-125.41, 890.98],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-3",
+   "look": "solid",
+   "from": [-125.41, 890.98],
+   "to": [-156.41, 855.36],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-edge-1",
+   "look": "solid",
+   "from": [-80.37, 944.39],
+   "to": [-99.43, 922.93],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-edge-2",
+   "look": "solid",
+   "from": [-99.43, 922.93],
+   "to": [-126.67, 892.13],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-w-edge-3",
+   "look": "solid",
+   "from": [-126.67, 892.13],
+   "to": [-155.95, 857.93],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-1",
+   "look": "solid",
+   "from": [-66.57, 942.56],
+   "to": [-76.65, 931.45],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-2",
+   "look": "short dashes",
+   "from": [-77.85, 929.85],
+   "to": [-93.94, 911.62],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-3-1",
+   "look": "solid",
+   "from": [-94.2, 911.18],
+   "to": [-117.91, 884.08],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-3-2",
+   "look": "solid",
+   "from": [-117.91, 884.08],
+   "to": [-144.58, 853.45],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-edge-1",
+   "look": "solid",
+   "from": [-65.32, 941.41],
+   "to": [-75.32, 930.23],
+   "status": "traced"
+  },
+  {
+   "id": "howard-bike-e-edge-2",
+   "look": "short dashes",
+   "from": [-76.6, 928.69],
+   "to": [-90.52, 912.97],
+   "status": "traced"
+  },
+  {
+   "id": "howard-lane-1-1",
+   "look": "dashed",
+   "from": [-110.3, 900.18],
+   "to": [-120.78, 886.72],
+   "status": "traced"
+  },
+  {
+   "id": "howard-lane-1-2",
+   "look": "dashed",
+   "from": [-120.78, 886.72],
+   "to": [-124.53, 881.75],
+   "status": "traced"
+  },
+  {
+   "id": "howard-lane-2",
+   "look": "solid",
+   "from": [-127.03, 878.88],
+   "to": [-147.16, 855.82],
+   "status": "traced"
+  },
+  {
+   "id": "howard-stop",
+   "look": "stop",
+   "from": [-149.64, 857.7],
+   "to": [-143.61, 852.15],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-s-1",
+   "look": "crossing",
+   "from": [-156.46, 855.0],
+   "to": [-148.06, 843.47],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-s-2",
+   "look": "crossing",
+   "from": [-161.96, 856.93],
+   "to": [-150.31, 840.79],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-w-1",
+   "look": "crossing",
+   "from": [-166.55, 859.25],
+   "to": [-175.09, 850.12],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-w-2",
+   "look": "crossing",
+   "from": [-166.56, 854.37],
+   "to": [-173.42, 847.5],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-n-1",
+   "look": "crossing",
+   "from": [-173.42, 847.5],
+   "to": [-165.75, 836.64],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-n-2",
+   "look": "crossing",
+   "from": [-175.43, 844.73],
+   "to": [-168.57, 834.75],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-e-1",
+   "look": "crossing",
+   "from": [-150.31, 840.79],
+   "to": [-163.82, 836.23],
+   "status": "traced"
+  },
+  {
+   "id": "howard-congress-crossing-e-2",
+   "look": "crossing",
+   "from": [-148.2, 838.44],
+   "to": [-160.97, 834.01],
+   "status": "traced"
+  },
+  {
+   "id": "congress-west-stop",
+   "look": "stop",
+   "from": [-170.87, 862.68],
+   "to": [-174.84, 859.54],
+   "status": "traced"
+  },
+  {
+   "id": "howard-north-stop",
+   "look": "stop",
+   "from": [-175.54, 834.39],
+   "to": [-180.63, 840.69],
+   "status": "traced"
+  },
+  {
+   "id": "howard-north-centre",
+   "look": "double yellow",
+   "from": [-175.64, 834.04],
+   "to": [-181.25, 829.53],
+   "status": "traced"
+  },
+  {
+   "id": "howard-north-centre-2",
+   "look": "double yellow",
+   "from": [-181.25, 829.53],
+   "to": [-198.4, 815.73],
+   "status": "guessed"
+  },
+  {
+   "id": "howard-north-lane",
+   "look": "solid",
+   "from": [-177.9, 836.46],
+   "to": [-183.36, 832.07],
+   "status": "traced"
+  },
+  {
+   "id": "howard-north-lane-2",
+   "look": "solid",
+   "from": [-183.36, 832.07],
+   "to": [-198.96, 819.55],
+   "status": "guessed"
+  },
+  {
+   "id": "congress-centre-6",
+   "look": "double yellow",
+   "from": [-90.12, 757.75],
+   "to": [-101.43, 771.5],
+   "status": "traced"
+  },
+  {
+   "id": "congress-centre-7",
+   "look": "double yellow",
+   "from": [-101.43, 771.5],
+   "to": [-112.74, 784.85],
+   "status": "faint"
+  },
+  {
+   "id": "congress-centre-8",
+   "look": "double yellow",
+   "from": [-112.74, 784.85],
+   "to": [-150.66, 830.44],
+   "status": "traced"
+  },
+  {
+   "id": "congress-lane-3",
+   "look": "dashed",
+   "from": [-72.65, 732.1],
+   "to": [-101.19, 766.5],
+   "status": "traced"
+  },
+  {
+   "id": "congress-lane-4",
+   "look": "dashed",
+   "from": [-101.19, 766.5],
+   "to": [-109.87, 776.84],
+   "status": "faint"
+  },
+  {
+   "id": "congress-lane-5",
+   "look": "dashed",
+   "from": [-109.87, 776.84],
+   "to": [-132.94, 804.48],
+   "status": "traced"
+  },
+  {
+   "id": "congress-lane-6",
+   "look": "solid",
+   "from": [-133.62, 805.22],
+   "to": [-153.09, 828.43],
+   "status": "traced"
+  },
+  {
+   "id": "congress-stop-howard",
+   "look": "stop",
+   "from": [-150.97, 830.58],
+   "to": [-155.44, 826.88],
+   "status": "traced"
+  },
+  {
+   "id": "congress-centre-9",
+   "look": "double yellow",
+   "from": [-171.63, 855.54],
+   "to": [-191.39, 879.42],
+   "status": "guessed"
+  }
+ ],
+ "arrows": [
+  {
+   "at": [-128.94, 878.73],
+   "go": [-0.68, -0.74],
+   "to": [
+    "left"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-144.27, 861.32],
+   "go": [-0.68, -0.74],
+   "to": [
+    "left"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-181.57, 831.47],
+   "go": [0.77, 0.64],
+   "to": [
+    "left"
+   ],
+   "status": "traced"
+  }
+ ],
+ "kerbs_not_lowered": [],
+ "ramps_moved": {},
+ "banks_about": "The map calls these grassy banks sidewalk. The 2023 heights show a step up of about half a metre behind the walk.",
+ "banks": [
+  [
+   [-60.76, 899.86],
+   [-64.16, 898.68],
+   [-70.48, 916.92],
+   [-67.08, 918.1]
+  ]
+ ],
+ "trees": [
+  [-73.53, 726.18],
+  [-80.34, 733.78],
+  [-90.19, 743.8],
+  [-98.35, 752.24],
+  [-119.38, 781.43],
+  [-139.59, 802.87],
+  [-146.53, 812.19],
+  [-153.43, 822.57],
+  [-66.66, 740.3],
+  [-141.55, 831.11],
+  [-141.28, 842.23],
+  [-110.23, 793.42],
+  [-116.86, 801.43],
+  [-122.66, 808.44],
+  [-133.18, 821.16],
+  [-28.43, 741.21],
+  [-18.75, 749.28],
+  [-31.3, 754.96],
+  [-3.39, 762.08],
+  [-17.64, 766.42],
+  [-24.21, 776.22],
+  [-28.88, 789.73],
+  [-33.79, 803.9],
+  [-36.9, 812.88],
+  [-54.57, 864.54],
+  [-62.03, 886.09],
+  [-63.79, 891.19],
+  [-67.59, 902.15],
+  [-70.53, 910.66],
+  [-31.61, 771.32],
+  [-34.75, 780.4],
+  [-37.7, 788.9],
+  [-40.77, 797.78],
+  [-43.59, 805.91],
+  [-46.59, 814.6],
+  [-49.67, 823.49],
+  [-52.68, 832.18],
+  [-55.69, 840.88],
+  [-99.39, 894.9],
+  [-106.69, 886.53],
+  [-113.7, 878.31],
+  [-121.01, 870.22],
+  [-128.17, 861.99],
+  [-135.26, 853.84],
+  [-142.49, 845.68],
+  [-136.79, 844.93],
+  [-115.63, 914.32],
+  [-123.76, 905.49],
+  [-151.9, 867.79]
+ ]
+}

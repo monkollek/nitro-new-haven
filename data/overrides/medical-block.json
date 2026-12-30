@@ -1,0 +1,833 @@
+{
+ "kind": "medical block",
+ "about": "The four streets round the block of the medical school, traced by eye from the state's 2023 aerial photos (data/raw/state/medical-photo-*.tif), good to about half a metre, and one or two metres for the trees. Points are [metres from College Street towards Church Street, metres south of Chapel Street]. traced: seen in the photo. faint: only partly seen, mostly in shade. guessed: added by us. Words on the road, bicycle signs and yield marks are left out.",
+ "source": "Connecticut 2023 aerial photos",
+ "frames_about": "Cedar Street and Congress Avenue run at an angle, so each street has its own line to measure along: from the first point towards the second. The right-hand side is positive.",
+ "frames": {
+  "frontage": [
+   [-279.3, 460.7],
+   [-60, 462.7]
+  ],
+  "york": [
+   [-279.3, 460.7],
+   [-275.7, 575.3]
+  ],
+  "cedar": [
+   [-62, 723],
+   [-235.2, 585.8]
+  ],
+  "congress": [
+   [-3.7, 652.8],
+   [-62, 723]
+  ]
+ },
+ "two_line_crossings_about": "Crossings within 20 m of these points are two painted lines in the photo, in the list below, and not stripes.",
+ "two_line_crossings": [
+  [-275.7, 575.3],
+  [-62, 723],
+  [-34.4, 690.8]
+ ],
+ "crossings_about": "Two mouths of the drive in front of the hospital, on the west side of York Street. The mapped sidewalk goes straight across them, and nothing says how the kerb is made. A ramp is assumed at each end.",
+ "crossings": [
+  {
+   "id": "hospital-drive-north",
+   "crosses": "the hospital drive",
+   "ends": [
+    "north",
+    "south"
+   ],
+   "line": [
+    [-288, 528],
+    [-288, 547]
+   ]
+  },
+  {
+   "id": "hospital-drive-south",
+   "crosses": "the hospital drive",
+   "ends": [
+    "north",
+    "south"
+   ],
+   "line": [
+    [-288, 563],
+    [-288, 580]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "frontage-w-lane-1",
+   "look": "solid",
+   "from": [-319.29, 459.74],
+   "to": [-299.29, 459.92],
+   "status": "guessed"
+  },
+  {
+   "id": "frontage-w-lane-1b",
+   "look": "solid",
+   "from": [-299.29, 459.92],
+   "to": [-292.79, 459.98],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-w-lane-2",
+   "look": "solid",
+   "from": [-319.32, 463.04],
+   "to": [-299.32, 463.22],
+   "status": "guessed"
+  },
+  {
+   "id": "frontage-w-lane-2b",
+   "look": "solid",
+   "from": [-299.32, 463.22],
+   "to": [-292.82, 463.28],
+   "status": "traced"
+  },
+  {
+   "id": "york-frontage-stop-w",
+   "look": "stop",
+   "from": [-292.26, 456.38],
+   "to": [-292.36, 466.78],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-1",
+   "look": "dashed",
+   "from": [-267.79, 459.7],
+   "to": [-250.79, 459.76],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-2",
+   "look": "dashed",
+   "from": [-250.79, 459.76],
+   "to": [-231.28, 458.94],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-3",
+   "look": "dashed",
+   "from": [-231.28, 458.94],
+   "to": [-217.28, 458.37],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-4",
+   "look": "dashed",
+   "from": [-217.28, 458.37],
+   "to": [-199.27, 458.28],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-5",
+   "look": "dashed",
+   "from": [-199.27, 458.28],
+   "to": [-149.28, 458.69],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-6",
+   "look": "dashed",
+   "from": [-149.28, 458.69],
+   "to": [-102.28, 459.16],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-7",
+   "look": "dashed",
+   "from": [-102.28, 459.16],
+   "to": [-80.29, 460.71],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-8",
+   "look": "dashed",
+   "from": [-80.29, 460.71],
+   "to": [-66.3, 461.64],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-9",
+   "look": "dashed",
+   "from": [-66.3, 461.64],
+   "to": [-41.32, 463.92],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-1-10",
+   "look": "dashed",
+   "from": [-41.32, 463.92],
+   "to": [-22.84, 465.94],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-1",
+   "look": "dashed",
+   "from": [-267.82, 463.1],
+   "to": [-259.32, 463.18],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-2",
+   "look": "dashed",
+   "from": [-259.32, 463.18],
+   "to": [-239.32, 462.56],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-3",
+   "look": "dashed",
+   "from": [-239.32, 462.56],
+   "to": [-224.31, 461.8],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-4",
+   "look": "dashed",
+   "from": [-224.31, 461.8],
+   "to": [-213.3, 461.45],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-5",
+   "look": "dashed",
+   "from": [-213.3, 461.45],
+   "to": [-199.3, 461.43],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-6",
+   "look": "dashed",
+   "from": [-199.3, 461.43],
+   "to": [-149.3, 461.59],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-7",
+   "look": "dashed",
+   "from": [-149.3, 461.59],
+   "to": [-104.31, 462.6],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-8",
+   "look": "dashed",
+   "from": [-104.31, 462.6],
+   "to": [-87.32, 463.55],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-9",
+   "look": "dashed",
+   "from": [-87.32, 463.55],
+   "to": [-66.33, 465.04],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-10",
+   "look": "dashed",
+   "from": [-66.33, 465.04],
+   "to": [-41.35, 467.47],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-lane-2-11",
+   "look": "dashed",
+   "from": [-41.35, 467.47],
+   "to": [-22.87, 469.44],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-bike-1",
+   "look": "short dashes",
+   "from": [-253.35, 466.14],
+   "to": [-219.34, 464.95],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-bike-2-1",
+   "look": "solid",
+   "from": [-217.34, 464.87],
+   "to": [-199.33, 464.78],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-bike-2-2",
+   "look": "solid",
+   "from": [-199.33, 464.78],
+   "to": [-149.33, 464.79],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-bike-2-3",
+   "look": "solid",
+   "from": [-149.33, 464.79],
+   "to": [-99.34, 465.64],
+   "status": "traced"
+  },
+  {
+   "id": "frontage-bike-3-1",
+   "look": "solid",
+   "from": [-99.34, 465.64],
+   "to": [-87.34, 466.45],
+   "status": "faint"
+  },
+  {
+   "id": "frontage-bike-3-2",
+   "look": "solid",
+   "from": [-87.34, 466.45],
+   "to": [-66.36, 467.94],
+   "status": "faint"
+  },
+  {
+   "id": "frontage-bike-3-3",
+   "look": "solid",
+   "from": [-66.36, 467.94],
+   "to": [-44.38, 470.14],
+   "status": "faint"
+  },
+  {
+   "id": "york-box-1",
+   "look": "crossing",
+   "from": [-272.85, 455.7],
+   "to": [-273.52, 466.32],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-2",
+   "look": "crossing",
+   "from": [-273.52, 466.32],
+   "to": [-284.42, 466.66],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-3",
+   "look": "crossing",
+   "from": [-284.42, 466.66],
+   "to": [-285.12, 453.68],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-4",
+   "look": "crossing",
+   "from": [-285.12, 453.68],
+   "to": [-272.85, 455.7],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a0",
+   "look": "solid",
+   "from": [-273.64, 465.0],
+   "to": [-274.73, 466.16],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a1",
+   "look": "solid",
+   "from": [-273.39, 461.02],
+   "to": [-278.32, 466.27],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a2",
+   "look": "solid",
+   "from": [-273.14, 457.03],
+   "to": [-281.92, 466.39],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a3",
+   "look": "solid",
+   "from": [-275.2, 455.51],
+   "to": [-284.3, 465.19],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a4",
+   "look": "solid",
+   "from": [-278.23, 455.01],
+   "to": [-284.49, 461.68],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-a5",
+   "look": "solid",
+   "from": [-281.25, 454.52],
+   "to": [-284.68, 458.16],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b0",
+   "look": "solid",
+   "from": [-274.35, 455.65],
+   "to": [-273.12, 456.8],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b1",
+   "look": "solid",
+   "from": [-278.85, 454.91],
+   "to": [-273.33, 460.1],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b2",
+   "look": "solid",
+   "from": [-283.36, 454.17],
+   "to": [-273.54, 463.4],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b3",
+   "look": "solid",
+   "from": [-284.78, 456.33],
+   "to": [-274.33, 466.15],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b4",
+   "look": "solid",
+   "from": [-284.58, 460.01],
+   "to": [-277.92, 466.26],
+   "status": "traced"
+  },
+  {
+   "id": "york-box-b5",
+   "look": "solid",
+   "from": [-284.38, 463.69],
+   "to": [-281.52, 466.37],
+   "status": "traced"
+  },
+  {
+   "id": "york-stop-n",
+   "look": "stop",
+   "from": [-273.92, 472.74],
+   "to": [-280.72, 472.95],
+   "status": "traced"
+  },
+  {
+   "id": "york-centre-1",
+   "look": "double yellow",
+   "from": [-280.85, 473.36],
+   "to": [-280.3, 495.75],
+   "status": "traced"
+  },
+  {
+   "id": "york-centre-2",
+   "look": "double yellow",
+   "from": [-280.3, 495.75],
+   "to": [-280.03, 510.75],
+   "status": "traced"
+  },
+  {
+   "id": "york-centre-3",
+   "look": "double yellow",
+   "from": [-280.03, 510.75],
+   "to": [-279.74, 535.75],
+   "status": "traced"
+  },
+  {
+   "id": "york-centre-4",
+   "look": "double yellow",
+   "from": [-279.74, 535.75],
+   "to": [-279.48, 564.76],
+   "status": "traced"
+  },
+  {
+   "id": "york-lane-1",
+   "look": "solid",
+   "from": [-277.01, 473.23],
+   "to": [-276.59, 500.63],
+   "status": "traced"
+  },
+  {
+   "id": "york-lane-2-1",
+   "look": "dashed",
+   "from": [-276.63, 510.64],
+   "to": [-276.25, 535.64],
+   "status": "traced"
+  },
+  {
+   "id": "york-lane-2-2",
+   "look": "dashed",
+   "from": [-276.25, 535.64],
+   "to": [-276.03, 564.65],
+   "status": "traced"
+  },
+  {
+   "id": "york-stop-s",
+   "look": "stop",
+   "from": [-279.52, 565.06],
+   "to": [-283.02, 565.17],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-york-crossing-1",
+   "look": "crossing",
+   "from": [-272.86, 570.05],
+   "to": [-272.51, 581.45],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-york-crossing-2",
+   "look": "crossing",
+   "from": [-269.48, 572.65],
+   "to": [-269.21, 581.34],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-stop",
+   "look": "stop",
+   "from": [-267.88, 572.6],
+   "to": [-267.65, 579.79],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-crossing-1",
+   "look": "crossing",
+   "from": [-272.51, 581.45],
+   "to": [-282.68, 582.27],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-crossing-2",
+   "look": "crossing",
+   "from": [-272.61, 584.55],
+   "to": [-282.58, 585.46],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-stop",
+   "look": "stop",
+   "from": [-274.32, 590.41],
+   "to": [-278.33, 590.43],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-centre-1",
+   "look": "double yellow",
+   "from": [-278.42, 590.74],
+   "to": [-279.0, 600.76],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-centre-2",
+   "look": "double yellow",
+   "from": [-279.0, 600.76],
+   "to": [-280.49, 610.81],
+   "status": "traced"
+  },
+  {
+   "id": "york-south-centre-2",
+   "look": "double yellow",
+   "from": [-280.49, 610.81],
+   "to": [-283.3, 619.9],
+   "status": "guessed"
+  },
+  {
+   "id": "cedar-bike-1-1",
+   "look": "solid yellow",
+   "from": [-70.64, 719.73],
+   "to": [-91.11, 703.38],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-bike-1-2",
+   "look": "solid yellow",
+   "from": [-91.11, 703.38],
+   "to": [-219.7, 601.59],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-bike-2",
+   "look": "solid yellow",
+   "from": [-219.7, 601.59],
+   "to": [-237.1, 588.13],
+   "status": "guessed"
+  },
+  {
+   "id": "cedar-bike-3-1",
+   "look": "solid yellow",
+   "from": [-237.1, 588.13],
+   "to": [-243.68, 583.55],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-bike-3-2",
+   "look": "solid yellow",
+   "from": [-243.68, 583.55],
+   "to": [-248.54, 579.99],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-bike-4",
+   "look": "solid yellow",
+   "from": [-248.54, 579.99],
+   "to": [-256.55, 579.74],
+   "status": "traced"
+  },
+  {
+   "id": "cedar-bike-5",
+   "look": "solid yellow",
+   "from": [-256.55, 579.74],
+   "to": [-267.36, 579.78],
+   "status": "guessed"
+  },
+  {
+   "id": "congress-cedar-crossing-w-1",
+   "look": "crossing",
+   "from": [-61.62, 732.99],
+   "to": [-72.02, 724.38],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-w-2",
+   "look": "crossing",
+   "from": [-61.53, 728.85],
+   "to": [-70.03, 721.87],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-e-1",
+   "look": "crossing",
+   "from": [-53.7, 724.6],
+   "to": [-64.16, 716.06],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-e-2",
+   "look": "crossing",
+   "from": [-51.59, 721.93],
+   "to": [-61.86, 713.8],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-n-1",
+   "look": "crossing",
+   "from": [-68.87, 722.66],
+   "to": [-64.03, 716.54],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-n-2",
+   "look": "crossing",
+   "from": [-71.46, 720.61],
+   "to": [-66.62, 714.5],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-s-1",
+   "look": "crossing",
+   "from": [-58.72, 730.45],
+   "to": [-54.06, 724.57],
+   "status": "traced"
+  },
+  {
+   "id": "congress-cedar-crossing-s-2",
+   "look": "crossing",
+   "from": [-56.21, 732.44],
+   "to": [-51.55, 726.56],
+   "status": "traced"
+  },
+  {
+   "id": "congress-stop-w",
+   "look": "stop",
+   "from": [-63.86, 735.82],
+   "to": [-68.56, 732.09],
+   "status": "traced"
+  },
+  {
+   "id": "congress-stop-e",
+   "look": "stop",
+   "from": [-55.1, 715.01],
+   "to": [-59.04, 711.61],
+   "status": "traced"
+  },
+  {
+   "id": "congress-centre-3",
+   "look": "double yellow",
+   "from": [-44.0, 705.0],
+   "to": [-54.02, 714.48],
+   "status": "traced"
+  },
+  {
+   "id": "congress-centre-4",
+   "look": "double yellow",
+   "from": [-68.93, 732.13],
+   "to": [-73.59, 737.74],
+   "status": "traced"
+  },
+  {
+   "id": "congress-centre-5",
+   "look": "double yellow",
+   "from": [-73.59, 737.74],
+   "to": [-90.2, 757.74],
+   "status": "guessed"
+  },
+  {
+   "id": "congress-lane-1b",
+   "look": "dashed",
+   "from": [-18.29, 666.68],
+   "to": [-45.12, 699.0],
+   "status": "faint"
+  },
+  {
+   "id": "congress-lane-2b",
+   "look": "solid",
+   "from": [-46.12, 700.12],
+   "to": [-56.4, 712.5],
+   "status": "traced"
+  }
+ ],
+ "arrows": [
+  {
+   "at": [-275.35, 478.08],
+   "go": [-0.03, -1.0],
+   "to": [
+    "right"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-275.15, 500.59],
+   "go": [-0.03, -1.0],
+   "to": [
+    "right"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-275.02, 523.6],
+   "go": [-0.03, -1.0],
+   "to": [
+    "right"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-274.54, 548.59],
+   "go": [-0.03, -1.0],
+   "to": [
+    "right"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-278.44, 500.69],
+   "go": [-0.03, -1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-278.21, 524.2],
+   "go": [-0.03, -1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-277.88, 544.2],
+   "go": [-0.03, -1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-282.23, 504.31],
+   "go": [0.03, 1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-281.93, 526.82],
+   "go": [0.03, 1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-281.52, 549.31],
+   "go": [0.03, 1.0],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-43.34, 465.65],
+   "go": [1.0, 0.01],
+   "to": [
+    "through"
+   ],
+   "status": "traced"
+  },
+  {
+   "at": [-42.8, 462.26],
+   "go": [1.0, 0.01],
+   "to": [
+    "through"
+   ],
+   "status": "faint"
+  }
+ ],
+ "kerbs_not_lowered": [],
+ "ramps_moved_about": "Where the state map shows road right up to a building: the ramp goes where the 2023 photo shows the sidewalk ending.",
+ "ramps_moved": {
+  "ramp-south-frontage-york-northwest": [-287.6, 450.6]
+ },
+ "banks_about": "Ground the state map calls sidewalk, but which falls away steeply behind it in the 2023 heights. Left out when the sidewalk is levelled.",
+ "banks": [
+  [
+   [-296, 481],
+   [-287.2, 481],
+   [-287.2, 515],
+   [-296, 515]
+  ]
+ ],
+ "trees": [
+  [-166.89, 470.73],
+  [-159.88, 470.39],
+  [-149.88, 470.48],
+  [-140.38, 470.57],
+  [-125.39, 471.1],
+  [-102.39, 471.81],
+  [-141.73, 453.85],
+  [-135.43, 453.91],
+  [-129.23, 453.97],
+  [-123.43, 454.02],
+  [-117.23, 454.08],
+  [-111.43, 454.13],
+  [-104.53, 454.19],
+  [-87.75, 455.65],
+  [-78.25, 456.33],
+  [-68.76, 457.02],
+  [-58.46, 457.51],
+  [-51.87, 457.97],
+  [-48.37, 458.41],
+  [-28.29, 460.49],
+  [-18.3, 461.48],
+  [-285.18, 493.4],
+  [-284.65, 526.2],
+  [-288.56, 548.03],
+  [-284.82, 558.92],
+  [-283.79, 588.4],
+  [-283.86, 595.71],
+  [-284.74, 602.94],
+  [-271.3, 588.01],
+  [-269.32, 510.91],
+  [-267.35, 554.37],
+  [-14.28, 650.51],
+  [-20.87, 662.98],
+  [-30.58, 674.68],
+  [-50.32, 698.45],
+  [-60.25, 710.09],
+  [-43.08, 713.68]
+ ]
+}

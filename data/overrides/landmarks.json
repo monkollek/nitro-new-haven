@@ -1,0 +1,3817 @@
+{
+ "about": "Landmarks modelled one by one: three from measured drawings of the Historic American Buildings Survey (Library of Congress), Trinity Church, Phelps Hall, the county courthouse, Battell Chapel the halls beside Phelps Hall and the eight halls round Old Campus mostly from photographs, and the public library from the architect's drawing of 1908 and photographs. The two theaters and two towers on College Street south of Chapel come from photographs of 1926 to 2025. The buildings of the medical school come from photographs of 1922 to 2025. The shapes are in scripts/landmarks.mjs, scripts/oldcampus.mjs, scripts/college.mjs, scripts/medical.mjs and scripts/medical-four.mjs. Here: where each one stands, in metres along Chapel Street from College Street (a) and across it (v, minus is towards Elm Street), and what of it stops the chair. Heights were checked against the state's 2023 surface heights. `rails` are low walls and railings that also stop the chair: lines, their thickness and their height. `paved` is ground in front that is paved, up to a wall that was moved. A landmark with a `street` is measured along that street of the medical school block instead (see data/overrides/medical-block.json). `raised` are terraces, ramps and planting beds that stand higher than the ground round them, each a flat piece through three heights. `rides` is ground added to the rideable area, and `road` is ground level with a drive.",
+ "date": "2026-12-25",
+ "landmarks": [
+  {
+   "id": "church-center",
+   "name": "Center Church",
+   "drawn": 1967,
+   "survey": "HABS CT-109",
+   "page": "https://www.loc.gov/item/ct0423/",
+   "note": "Drawings redrawn in 1967 from 1913 tracings. They have no sizes written on, so they were scaled to the 2023 outline and heights, which they fit.",
+   "check": {
+    "what": "top of the steeple above the ground",
+    "drawn_m": 57.0,
+    "measured_2023_m": 57.1
+   },
+   "outline": null,
+   "replaces": [],
+   "steps": [
+    [
+     132.2,
+     -154.45
+    ],
+    [
+     137.8,
+     -154.45
+    ],
+    [
+     137.8,
+     -132.35
+    ],
+    [
+     132.2,
+     -132.35
+    ]
+   ],
+   "steps_high_m": 1.0
+  },
+  {
+   "id": "church-united",
+   "name": "United Church",
+   "drawn": 1934,
+   "survey": "HABS CT-3-1",
+   "page": "https://www.loc.gov/item/ct0208/",
+   "note": "Sizes are written on the drawings. The state's outline is the edge of the roof, about 0.8 m outside the walls, so the walls come from the drawings.",
+   "check": {
+    "what": "top of the steeple above the ground",
+    "drawn_m": 42.7,
+    "measured_2023_m": 42.9
+   },
+   "outline": [
+    [
+     104.65,
+     -250.11
+    ],
+    [
+     131.6,
+     -250.11
+    ],
+    [
+     131.6,
+     -246.15
+    ],
+    [
+     134.35,
+     -246.15
+    ],
+    [
+     134.35,
+     -233.25
+    ],
+    [
+     131.6,
+     -233.25
+    ],
+    [
+     131.6,
+     -229.29
+    ],
+    [
+     104.65,
+     -229.29
+    ],
+    [
+     104.65,
+     -233.74
+    ],
+    [
+     102.65,
+     -233.74
+    ],
+    [
+     102.65,
+     -245.66
+    ],
+    [
+     104.65,
+     -245.66
+    ]
+   ],
+   "replaces": [],
+   "steps": [
+    [
+     134.35,
+     -246.6
+    ],
+    [
+     137.5,
+     -246.6
+    ],
+    [
+     137.5,
+     -232.8
+    ],
+    [
+     134.35,
+     -232.8
+    ]
+   ],
+   "steps_high_m": 0.99
+  },
+  {
+   "id": "church-trinity",
+   "name": "Trinity Church",
+   "drawn": 2023,
+   "survey": "photographs on Wikimedia Commons and the architect's description of 1816",
+   "page": "https://commons.wikimedia.org/wiki/Category:Trinity_Church_on_the_Green",
+   "note": "No measured drawing was found. The front, back and tower were scaled from four public domain photographs of 2023, with the camera worked out from the measured width and top wall of the tower (36.9 m). As a check, the same photograph gives a width of 22.2 m for the church and 12.9 m for the edge of its roof. The architect wrote 74 feet (22.6 m) in 1816, and the 2023 heights say 13.0 m. The tips of the tower's corner pinnacles are 39.7 m high in the photographs and 38.6 m in the 2023 heights, which can miss such thin points. The long sides are guessed: only the number and size of their windows come from the description. The noticeboard in the photograph says that the step-free entrance and lift are on the left side of the church, which is the side towards Chapel Street. Its exact place is not known, so it is not drawn.",
+   "check": {
+    "what": "edge of the big roof above the ground",
+    "drawn_m": 12.9,
+    "measured_2023_m": 13.0
+   },
+   "tip_m": 39.7,
+   "outline": [
+    [
+     94.9,
+     -42.65
+    ],
+    [
+     133.4,
+     -42.65
+    ],
+    [
+     133.4,
+     -34.98
+    ],
+    [
+     136.85,
+     -34.98
+    ],
+    [
+     136.85,
+     -27.62
+    ],
+    [
+     133.4,
+     -27.62
+    ],
+    [
+     133.4,
+     -19.95
+    ],
+    [
+     94.9,
+     -19.95
+    ]
+   ],
+   "replaces": [],
+   "steps": [
+    [
+     133.4,
+     -41.06
+    ],
+    [
+     136.9,
+     -41.06
+    ],
+    [
+     136.9,
+     -36.3
+    ],
+    [
+     139.75,
+     -36.3
+    ],
+    [
+     139.75,
+     -26.3
+    ],
+    [
+     136.9,
+     -26.3
+    ],
+    [
+     136.9,
+     -21.54
+    ],
+    [
+     133.4,
+     -21.54
+    ]
+   ],
+   "steps_high_m": 0.7
+  },
+  {
+   "id": "city-hall",
+   "name": "New Haven City Hall",
+   "drawn": 1971,
+   "survey": "HABS CT-281",
+   "page": "https://www.loc.gov/item/ct0067/",
+   "note": "The survey measured the plans and tower. The front was scaled from its photographs and a copy of the architect's picture. The survey calls its tower top conjectural: it had been taken down, and has been rebuilt since. The 2023 heights fit the drawing. The front stands 1 to 2 m further out than the state's outline, as the 2023 heights show too.",
+   "check": {
+    "what": "top of the clock tower above the ground",
+    "drawn_m": 46.8,
+    "measured_2023_m": 46.9
+   },
+   "base": 7.3,
+   "middle": [
+    297.35,
+    -165.9
+   ],
+   "outline": [
+    [
+     292.6,
+     -180.25
+    ],
+    [
+     303.0,
+     -180.25
+    ],
+    [
+     303.0,
+     -152.3
+    ],
+    [
+     293.0,
+     -152.3
+    ],
+    [
+     293.0,
+     -160.4
+    ],
+    [
+     293.9,
+     -160.4
+    ],
+    [
+     293.9,
+     -171.55
+    ],
+    [
+     292.6,
+     -171.55
+    ]
+   ],
+   "clears": [
+    290.5,
+    -181.2,
+    292.6,
+    -170.5
+   ],
+   "replaces": [
+    "b-290178-205048",
+    "b-290181-205044",
+    "b-290184-205059"
+   ],
+   "steps": null
+  },
+  {
+   "id": "phelps-hall",
+   "name": "Phelps Hall",
+   "drawn": 1901,
+   "survey": "photographs on Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/Category:Phelps_Hall",
+   "note": "No measured drawing was found. The street front was scaled from two public domain photographs, a postcard of 1901 and a view of about 1900. Where both cameras stood was worked out from corners seen in both, with the four turrets placed by the 2023 heights. Shared corners agree to about 0.1 m, but all heights together could be up to half a metre too high or too low. The courtyard side follows photographs of 2014 and 2024 that were only looked at. No free recent photograph of the street front was found. The two long sides are guessed. The iron gate stood open in the old photograph. The map shows a footpath through the arch, and the ride goes through it.",
+   "check": {
+    "what": "top of the stepped wall in the middle of the front, above the ground",
+    "drawn_m": 32.2,
+    "measured_2023_m": 32.3
+   },
+   "tip_m": 39.7,
+   "base": 11.95,
+   "middle": [
+    -24.2,
+    -132.75
+   ],
+   "outline": [
+    [
+     -13.66,
+     -127.15
+    ],
+    [
+     -13.6,
+     -127.15
+    ],
+    [
+     -12.55,
+     -126.1
+    ],
+    [
+     -12.55,
+     -124.6
+    ],
+    [
+     -13.6,
+     -123.55
+    ],
+    [
+     -15.1,
+     -123.55
+    ],
+    [
+     -16.15,
+     -124.6
+    ],
+    [
+     -16.15,
+     -125.25
+    ],
+    [
+     -32.2,
+     -125.25
+    ],
+    [
+     -32.2,
+     -124.6
+    ],
+    [
+     -33.25,
+     -123.55
+    ],
+    [
+     -34.75,
+     -123.55
+    ],
+    [
+     -35.8,
+     -124.6
+    ],
+    [
+     -35.8,
+     -126.1
+    ],
+    [
+     -34.75,
+     -127.15
+    ],
+    [
+     -34.7,
+     -127.15
+    ],
+    [
+     -34.7,
+     -138.35
+    ],
+    [
+     -34.75,
+     -138.35
+    ],
+    [
+     -35.8,
+     -139.4
+    ],
+    [
+     -35.8,
+     -140.9
+    ],
+    [
+     -34.75,
+     -141.95
+    ],
+    [
+     -33.25,
+     -141.95
+    ],
+    [
+     -32.2,
+     -140.9
+    ],
+    [
+     -32.2,
+     -140.25
+    ],
+    [
+     -16.15,
+     -140.25
+    ],
+    [
+     -16.15,
+     -140.9
+    ],
+    [
+     -15.1,
+     -141.95
+    ],
+    [
+     -13.6,
+     -141.95
+    ],
+    [
+     -12.55,
+     -140.9
+    ],
+    [
+     -12.55,
+     -139.4
+    ],
+    [
+     -13.6,
+     -138.35
+    ],
+    [
+     -13.66,
+     -138.35
+    ],
+    [
+     -13.66,
+     -136.65
+    ],
+    [
+     -12.91,
+     -136.65
+    ],
+    [
+     -12.91,
+     -135.8
+    ],
+    [
+     -13.66,
+     -135.8
+    ],
+    [
+     -13.66,
+     -129.7
+    ],
+    [
+     -12.91,
+     -129.7
+    ],
+    [
+     -12.91,
+     -128.85
+    ],
+    [
+     -13.66,
+     -128.85
+    ]
+   ],
+   "clears": [
+    -16.2,
+    -142.2,
+    -12.0,
+    -123.2
+   ],
+   "replaces": [
+    "b-289887-205167",
+    "b-289883-205179",
+    "b-289878-205190"
+   ],
+   "steps": null,
+   "passages": [
+    [
+     -36.5,
+     -134.9,
+     -12,
+     -130.6
+    ]
+   ]
+  },
+  {
+   "id": "public-library",
+   "name": "New Haven Free Public Library",
+   "drawn": 1908,
+   "survey": "The architect's front drawing of 1908 (public domain) and photographs of about 1987 and 2024",
+   "page": "https://commons.wikimedia.org/wiki/Category:New_Haven_Free_Public_Library",
+   "note": "Sizes on the front were read from the 1908 drawing, whose scale comes from its written heights. The low front terrace, both flights of steps and the stone railing are in the 2024 photograph and the 2023 heights. The rear was enlarged after the drawing and keeps its plain blocks. Lettering and banners are left out. No step-free entrance is drawn, because none has been confirmed.",
+   "check": {
+    "what": "top of the railing on the roof above the sidewalk",
+    "drawn_m": 15.6,
+    "measured_2023_m": 15.7
+   },
+   "base": 7.6,
+   "middle": [
+    185.35,
+    -315
+   ],
+   "outline": [
+    [
+     169.55,
+     -332.1
+    ],
+    [
+     201.2,
+     -332.1
+    ],
+    [
+     201.2,
+     -300.2
+    ],
+    [
+     193.45,
+     -300.2
+    ],
+    [
+     193.45,
+     -297.1
+    ],
+    [
+     177.25,
+     -297.1
+    ],
+    [
+     177.25,
+     -300.2
+    ],
+    [
+     169.55,
+     -300.2
+    ]
+   ],
+   "clears": [
+    176.8,
+    -300.1,
+    193.6,
+    -289.3
+   ],
+   "replaces": [
+    "b-290155-205235",
+    "b-290144-205216",
+    "b-290149-205225"
+   ],
+   "steps": [
+    [
+     179.1,
+     -297.1
+    ],
+    [
+     177.9,
+     -295.4
+    ],
+    [
+     177.9,
+     -290.9
+    ],
+    [
+     179.1,
+     -289.6
+    ],
+    [
+     179.1,
+     -287.4
+    ],
+    [
+     191.5,
+     -287.4
+    ],
+    [
+     191.5,
+     -289.6
+    ],
+    [
+     192.6,
+     -290.9
+    ],
+    [
+     192.6,
+     -295.4
+    ],
+    [
+     191.5,
+     -297.1
+    ]
+   ],
+   "steps_high_m": 1.88,
+   "rails": {
+    "thick_m": 0.55,
+    "high_m": 1.8,
+    "lines": [
+     [
+      [
+       165.55,
+       -297.6
+      ],
+      [
+       165.55,
+       -287.95
+      ],
+      [
+       179.2,
+       -287.95
+      ]
+     ],
+     [
+      [
+       191.4,
+       -287.95
+      ],
+      [
+       217.1,
+       -287.95
+      ]
+     ],
+     [
+      [
+       165.55,
+       -320.3
+      ],
+      [
+       165.55,
+       -306.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "county-courthouse",
+   "name": "County Courthouse",
+   "drawn": 2024,
+   "survey": "The National Register record of 2003 and a photograph of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/03000404_text",
+   "note": "The front and the Church Street side were scaled from the photograph, which was itself fitted to the 2023 heights, so there is no separate check. The west and north sides follow the written record. The figures and carving are simplified, and the seals are left out. The record describes a ramp on the west side in 2002: it is not drawn, because nobody has confirmed it is still there.",
+   "check": {
+    "what": "top of the wall above the front, above the ground",
+    "drawn_m": null,
+    "measured_2023_m": 22.2
+   },
+   "base": 7.9,
+   "middle": [
+    244.95,
+    -320
+   ],
+   "outline": null,
+   "clears": [
+    228.3,
+    -317,
+    262,
+    -299.4
+   ],
+   "replaces": [
+    "b-290196-205216",
+    "b-290193-205207",
+    "b-290203-205201",
+    "b-290214-205201",
+    "b-290215-205194",
+    "b-290201-205225",
+    "b-290210-205242",
+    "b-290230-205220",
+    "b-290218-205226",
+    "b-290221-205258",
+    "b-290244-205245",
+    "b-290233-205257"
+   ],
+   "steps": [
+    [
+     227.75,
+     -300.0
+    ],
+    [
+     227.75,
+     -287.55
+    ],
+    [
+     262.35,
+     -287.55
+    ],
+    [
+     262.35,
+     -300.0
+    ]
+   ],
+   "steps_high_m": 0.5,
+   "rails": {
+    "thick_m": 2.0,
+    "high_m": 3.0,
+    "lines": [
+     [
+      [
+       263.0,
+       -301.5
+      ],
+      [
+       265.1,
+       -301.5
+      ]
+     ],
+     [
+      [
+       263.0,
+       -313.5
+      ],
+      [
+       265.1,
+       -313.5
+      ]
+     ],
+     [
+      [
+       263.6,
+       -321
+      ],
+      [
+       265.1,
+       -321
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "battell-chapel",
+   "name": "Battell Chapel",
+   "drawn": 2023,
+   "survey": "Photographs of about 1890 and 2023 (public domain)",
+   "page": "https://commons.wikimedia.org/wiki/Category:Battell_Chapel",
+   "note": "The Elm Street gable was scaled from a square-on photograph. The nave, the round end and the towers were read from slanted ones, so they are less exact. The courtyard side and the west front are guessed. The stone wall along both sidewalks is in the photographs; its height is within about 0.3 m. Its corner is cut back a little, because a kerb ramp whose place is guessed points straight at it. The step-free entrance is on Old Campus, outside the ride. The low wing towards the courtyard was added later, from a photograph of about 1890. Its middle is hidden there and guessed.",
+   "check": {
+    "what": "tip of the Elm Street gable above the ground",
+    "drawn_m": 23.05,
+    "measured_2023_m": 23.2
+   },
+   "base": 11.4,
+   "middle": [
+    -32,
+    -254
+   ],
+   "outline": null,
+   "clears": [
+    -53.7,
+    -265.6,
+    -13.4,
+    -240.0
+   ],
+   "replaces": [
+    "b-289933-205289",
+    "b-289947-205281",
+    "b-289918-205298",
+    "b-289922-205282"
+   ],
+   "steps": null,
+   "rails": {
+    "thick_m": 0.45,
+    "high_m": 1.24,
+    "lines": [
+     [
+      [
+       -45.7,
+       -266.88
+      ],
+      [
+       -14.2,
+       -266.88
+      ],
+      [
+       -12.22,
+       -264.9
+      ],
+      [
+       -12.22,
+       -246.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bingham-hall",
+   "name": "Bingham Hall",
+   "drawn": 2014,
+   "survey": "Photographs of about 2009 to 2014 on Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/Category:Bingham_Hall_(Yale_University)",
+   "note": "No measured drawing was found. The corner tower was scaled from one slanted photograph of 2014; its overall height was set by the 2023 heights, so nothing independent confirms it. Windows on its two street sides could be up to half a metre out. The sides away from the street, the long wings' window spots and the bay windows of the College Street wing are partly guessed. The state's outline leaves out the two turrets on College Street, so the walls there were drawn in from the 2023 heights. The low stone edge beside both sidewalks is in photographs, and the 2023 ground rises behind it; its height is guessed to about 0.2 m.",
+   "check": {
+    "what": "top of the stair turret above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 39.2
+   },
+   "base": 12.8,
+   "middle": [
+    -24.4,
+    -24.6
+   ],
+   "outline": [
+    [
+     -19.9,
+     -16.63
+    ],
+    [
+     -16.63,
+     -16.63
+    ],
+    [
+     -16.63,
+     -19.3
+    ],
+    [
+     -16.85,
+     -19.3
+    ],
+    [
+     -16.85,
+     -29.9
+    ],
+    [
+     -15.45,
+     -29.9
+    ],
+    [
+     -14.2,
+     -31.15
+    ],
+    [
+     -14.2,
+     -32.85
+    ],
+    [
+     -15.45,
+     -34.1
+    ],
+    [
+     -17.15,
+     -34.1
+    ],
+    [
+     -18.3,
+     -33.0
+    ],
+    [
+     -18.3,
+     -34.5
+    ],
+    [
+     -19.9,
+     -34.5
+    ]
+   ],
+   "clears": [
+    -19.8,
+    -34.4,
+    -14,
+    -16.8
+   ],
+   "replaces": [
+    "b-289829-205085",
+    "b-289842-205106",
+    "b-289815-205092"
+   ],
+   "steps": null,
+   "rails": {
+    "thick_m": 0.32,
+    "high_m": 0,
+    "lines": [
+     [
+      [
+       -48.5,
+       -8.21
+      ],
+      [
+       -14.47,
+       -8.21
+      ],
+      [
+       -12.61,
+       -10.07
+      ],
+      [
+       -12.61,
+       -54.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "welch-hall",
+   "name": "Welch Hall",
+   "drawn": 1900,
+   "survey": "Photographs of about 1890 and 1900 (public domain)",
+   "page": "https://commons.wikimedia.org/wiki/Category:Welch_Hall_(Yale_University)",
+   "note": "No measured drawing was found. The street side was scaled from a photograph of about 1900, using the camera position worked out for Phelps Hall. No free recent photograph of that side was found, so it may have changed. The front steps are in that photograph, but how many there are and how far they reach is guessed from the 2023 ground. The courtyard side and both ends are simplified. The doorways on the courtyard side stand where OpenStreetMap has the entrances; their shape is a guess.",
+   "check": {
+    "what": "peak of the south gable above the ground",
+    "drawn_m": 19.5,
+    "measured_2023_m": 19.5
+   },
+   "base": 12.7,
+   "middle": [
+    -24,
+    -99.85
+   ],
+   "outline": null,
+   "clears": [
+    -31,
+    -125.6,
+    -17,
+    -74.2
+   ],
+   "replaces": [
+    "b-289867-205150"
+   ],
+   "steps": [
+    [
+     -16.5,
+     -98.35
+    ],
+    [
+     -13.38,
+     -98.35
+    ],
+    [
+     -13.38,
+     -101.35
+    ],
+    [
+     -16.5,
+     -101.35
+    ]
+   ],
+   "steps_high_m": 1.5
+  },
+  {
+   "id": "lawrance-hall",
+   "name": "Lawrance Hall",
+   "drawn": 1900,
+   "survey": "Photographs of 1895, about 1900 and 2014",
+   "page": "https://commons.wikimedia.org/wiki/Category:Lawrance_Hall_(Yale_University)",
+   "note": "No measured drawing was found. The only free view of the street side is distant, from about 1900: floors, the spots of the lower windows and the south turret come from it, to within about half a metre. Window shapes follow the courtyard side. Upper windows, dormers, the north turret's details and the brick patterns are partly guessed. The two chimney breasts are placed where the 2023 heights show tall narrow shapes at the street wall. The courtyard side is simplified, without its four porches. The doorways on the courtyard side stand where OpenStreetMap has the entrances; their shape is a guess.",
+   "check": {
+    "what": "flat top of the roof above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 22.3
+   },
+   "base": 12.78,
+   "middle": [
+    -24.4,
+    -164.5
+   ],
+   "outline": null,
+   "clears": [
+    -30.8,
+    -188,
+    -19,
+    -141.1
+   ],
+   "replaces": [
+    "b-289898-205206"
+   ],
+   "steps": null
+  },
+  {
+   "id": "farnam-hall",
+   "name": "Farnam Hall",
+   "drawn": 1868,
+   "survey": "The architects' published drawing of 1868, and photographs of about 1900 and 2014",
+   "page": "https://commons.wikimedia.org/wiki/Category:Farnam_Hall_(Yale_University)",
+   "note": "Floor heights come from a 2014 photograph of the courtyard side and the architects' drawing, checked against a distant street view of about 1900. That view also gave the spots of most street windows, to within about half a metre. The dormers and the two stair bays' windows on the street are partly guessed. The roof follows the 2023 heights: the drawing shows a taller one. All three entrances face the courtyard, so there is no door on the street. The courtyard side is simplified. Its three doorways stand where OpenStreetMap has the entrances, but their shape is a guess.",
+   "check": {
+    "what": "ridge of the roof above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 17.7
+   },
+   "base": 12.84,
+   "middle": [
+    -24.5,
+    -215.3
+   ],
+   "outline": null,
+   "clears": [
+    -30.2,
+    -242.8,
+    -19,
+    -188
+   ],
+   "replaces": [
+    "b-289923-205250"
+   ],
+   "steps": null
+  },
+  {
+   "id": "vanderbilt-hall",
+   "name": "Vanderbilt Hall",
+   "drawn": 2014,
+   "survey": "Photographs of about 1900, 2009, 2014 and 2015",
+   "page": "https://commons.wikimedia.org/wiki/File:ConnHallVanderbiltMclellan.jpg",
+   "note": "The gate tower, the courtyard side and the court on Chapel Street were read from photographs, to within about half a metre. The outer sides and the exact number of windows are guessed. Its carving is simplified and the lettering is left out. The iron fence and piers follow the photographs, but the fence height is an estimate. Both openings in the fence, at the mapped paths, are drawn without gates. A photograph of 2014 shows the tall middle gate shut, and we do not know when it is open.",
+   "check": {
+    "what": "corner turrets of the gate tower above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 26.2
+   },
+   "base": 12.4,
+   "middle": [
+    -82.5,
+    -34
+   ],
+   "outline": null,
+   "clears": [
+    -111.5,
+    -53,
+    -53.5,
+    -15
+   ],
+   "replaces": [
+    "b-289768-205133",
+    "b-289789-205132",
+    "b-289801-205114"
+   ],
+   "steps": null,
+   "passages": [
+    [
+     -84.75,
+     -55,
+     -81.4,
+     -37
+    ]
+   ],
+   "iron_fences_m": {
+    "293802320": 2.7,
+    "1344490319": 2.7,
+    "293802319": 2.7,
+    "230910657": 2.4
+   }
+  },
+  {
+   "id": "connecticut-hall",
+   "name": "Connecticut Hall",
+   "drawn": 1934,
+   "survey": "HABS CONN,5-NEWHA,6A, measured drawings of February 1934",
+   "page": "https://commons.wikimedia.org/wiki/Category:Connecticut_Hall_(Yale_University)",
+   "note": "All four sides are in the drawings, with written sizes. A photograph of 2010 shows the same windows, shutters, stone lintels and downpipes. The first floor is drawn 4 inches above the ground. Colours come from the 2010 photograph and are approximate. Left out: the two tablets, the date stone, the cellar grilles and window air conditioners.",
+   "check": {
+    "what": "chimneys above the ground",
+    "drawn_m": 15.4,
+    "measured_2023_m": 15.5
+   },
+   "base": 13.08,
+   "middle": [
+    -61,
+    -78.5
+   ],
+   "outline": [
+    [
+     -67.22,
+     -93.7
+    ],
+    [
+     -55.02,
+     -93.7
+    ],
+    [
+     -55.02,
+     -63.22
+    ],
+    [
+     -67.22,
+     -63.22
+    ]
+   ],
+   "clears": [
+    -68.5,
+    -95,
+    -53.5,
+    -61.5
+   ],
+   "replaces": [
+    "b-289824-205149"
+   ],
+   "steps": null
+  },
+  {
+   "id": "mcclellan-hall",
+   "name": "McClellan Hall",
+   "drawn": 2014,
+   "survey": "Photographs of 2014 and 2015",
+   "page": "https://commons.wikimedia.org/wiki/File:McClellan_and_Connecticut_Halls_spring.JPG",
+   "note": "The gable end and the side towards Connecticut Hall come from photographs. The side towards Linsly-Chittenden Hall is drawn to match, without doors.",
+   "check": {
+    "what": "chimneys above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 15.9
+   },
+   "base": 13.41,
+   "middle": [
+    -104,
+    -78
+   ],
+   "outline": null,
+   "clears": [
+    -111.5,
+    -94,
+    -96.5,
+    -62
+   ],
+   "replaces": [
+    "b-289786-205170"
+   ],
+   "steps": null
+  },
+  {
+   "id": "linsly-chittenden-hall",
+   "name": "Linsly-Chittenden Hall",
+   "drawn": null,
+   "survey": "An undated modern photograph and one of about 1895",
+   "page": "https://commons.wikimedia.org/wiki/File:YaleOldCAmpus4936.JPG",
+   "note": "The gabled courtyard front comes from an undated modern photograph. The older south side, its porch and the round reading room come from one of about 1895, so they may have changed. The north and High Street sides are guessed to match.",
+   "check": {
+    "what": "gable of the courtyard front above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 23.8
+   },
+   "base": 13.4,
+   "middle": [
+    -131,
+    -90
+   ],
+   "outline": null,
+   "clears": [
+    -150,
+    -113,
+    -113.5,
+    -63
+   ],
+   "replaces": [
+    "b-289769-205198",
+    "b-289768-205177",
+    "b-289753-205181"
+   ],
+   "steps": null
+  },
+  {
+   "id": "dwight-hall",
+   "name": "Dwight Hall",
+   "drawn": 2023,
+   "survey": "Photographs of 2023 and an undated modern one",
+   "page": "https://commons.wikimedia.org/wiki/File:Dwight_Hall_chapel_facade,_Yale_University,_New_Haven,_Connecticut.jpg",
+   "note": "The chapel front comes from photographs of both ends. The five steps at the door, and the few at the south pavilion, are in an undated modern photograph; their height is estimated, and they stop the chair. The side walls, the north pavilion and the small doors in the links are guessed. Faces and leaves in the carving are left out.",
+   "check": {
+    "what": "copper turrets above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 25.5
+   },
+   "base": 13.67,
+   "middle": [
+    -135,
+    -135
+   ],
+   "outline": [
+    [
+     -125.5,
+     -112.7
+    ],
+    [
+     -125.5,
+     -121.1
+    ],
+    [
+     -129.1,
+     -121.1
+    ],
+    [
+     -129.1,
+     -128.9
+    ],
+    [
+     -122.3,
+     -128.9
+    ],
+    [
+     -122.3,
+     -131.1
+    ],
+    [
+     -120.2,
+     -131.1
+    ],
+    [
+     -120.2,
+     -139.8
+    ],
+    [
+     -122.3,
+     -139.8
+    ],
+    [
+     -122.3,
+     -142
+    ],
+    [
+     -129.7,
+     -142
+    ],
+    [
+     -129.7,
+     -149.7
+    ],
+    [
+     -125.8,
+     -149.7
+    ],
+    [
+     -125.8,
+     -157.6
+    ],
+    [
+     -144.9,
+     -157.6
+    ],
+    [
+     -144.9,
+     -149.7
+    ],
+    [
+     -142.8,
+     -149.7
+    ],
+    [
+     -142.8,
+     -142
+    ],
+    [
+     -148,
+     -142
+    ],
+    [
+     -148,
+     -139.8
+    ],
+    [
+     -150.3,
+     -139.8
+    ],
+    [
+     -150.3,
+     -131.1
+    ],
+    [
+     -148,
+     -131.1
+    ],
+    [
+     -148,
+     -128.9
+    ],
+    [
+     -142.5,
+     -128.9
+    ],
+    [
+     -142.5,
+     -121.1
+    ],
+    [
+     -144.4,
+     -121.1
+    ],
+    [
+     -144.4,
+     -112.7
+    ]
+   ],
+   "clears": [
+    -151,
+    -158,
+    -119.5,
+    -112.4
+   ],
+   "replaces": [
+    "b-289778-205219",
+    "b-289781-205226",
+    "b-289786-205234",
+    "b-289775-205242",
+    "b-289799-205228",
+    "b-289792-205246",
+    "b-289796-205251"
+   ],
+   "steps": [
+    [
+     -120.7,
+     -138
+    ],
+    [
+     -118.1,
+     -138
+    ],
+    [
+     -118.1,
+     -132.9
+    ],
+    [
+     -120.7,
+     -132.9
+    ]
+   ],
+   "steps_high_m": 1.0,
+   "rails": {
+    "lines": [
+     [
+      [
+       -124.95,
+       -118
+      ],
+      [
+       -124.95,
+       -115.6
+      ]
+     ]
+    ],
+    "thick_m": 1.1,
+    "high_m": 0.6
+   }
+  },
+  {
+   "id": "lanman-wright-hall",
+   "name": "Lanman-Wright Hall",
+   "drawn": 2014,
+   "survey": "Three photographs of 2014",
+   "page": "https://commons.wikimedia.org/wiki/File:Lanam_Wright_facade_horizontal.JPG",
+   "note": "The court side of the north range comes from photographs, and the rest is drawn to match, including the side on Elm Street. The court is a step up behind a low wall, with five steps, as photographed; the steps are also in OpenStreetMap. The two carved lions with shields are left out. The door at ground level by the end of the north range is real, but we do not know what it leads to.",
+   "check": {
+    "what": "ridge of the roof above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 22.1
+   },
+   "base": 13.5,
+   "middle": [
+    -137,
+    -241
+   ],
+   "outline": null,
+   "clears": [
+    -153,
+    -265,
+    -118,
+    -218
+   ],
+   "replaces": [
+    "b-289836-205327",
+    "b-289836-205348"
+   ],
+   "steps": [
+    [
+     -123.1,
+     -240.7
+    ],
+    [
+     -120.4,
+     -240.7
+    ],
+    [
+     -120.4,
+     -236.5
+    ],
+    [
+     -123.1,
+     -236.5
+    ]
+   ],
+   "steps_high_m": 0.95,
+   "rails": {
+    "lines": [
+     [
+      [
+       -122.9,
+       -229.3
+      ],
+      [
+       -122.9,
+       -236.5
+      ]
+     ],
+     [
+      [
+       -122.9,
+       -240.7
+      ],
+      [
+       -122.9,
+       -248.4
+      ]
+     ]
+    ],
+    "thick_m": 0.4,
+    "high_m": 1.5
+   }
+  },
+  {
+   "id": "durfee-hall",
+   "name": "Durfee Hall",
+   "drawn": 2014,
+   "survey": "Photographs of 2014, 2009 and about 1890",
+   "page": "https://commons.wikimedia.org/wiki/File:Durfee_Hall_spring.JPG",
+   "note": "The courtyard side comes from photographs: floors, windows, porches and chimneys, to within about half a metre. The side on Elm Street is guessed to match it, without doors. The porches have a few steps in the photographs; their height is estimated, and they stop the chair. The gateway beside the hall is simplified, and the ride ends there.",
+   "check": {
+    "what": "chimneys above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 24.3
+   },
+   "base": 13.28,
+   "middle": [
+    -85.5,
+    -254
+   ],
+   "outline": null,
+   "clears": [
+    -113.5,
+    -261,
+    -57.5,
+    -247.5
+   ],
+   "replaces": [
+    "b-289889-205314"
+   ],
+   "steps": null,
+   "rails": {
+    "lines": [
+     [
+      [
+       -108.15,
+       -247.4
+      ],
+      [
+       -105.85,
+       -247.4
+      ]
+     ],
+     [
+      [
+       -97.15,
+       -247.4
+      ],
+      [
+       -94.85,
+       -247.4
+      ]
+     ],
+     [
+      [
+       -85.15,
+       -247.4
+      ],
+      [
+       -82.85,
+       -247.4
+      ]
+     ],
+     [
+      [
+       -73.15,
+       -247.4
+      ],
+      [
+       -70.85,
+       -247.4
+      ]
+     ],
+     [
+      [
+       -64.15,
+       -247.4
+      ],
+      [
+       -61.85,
+       -247.4
+      ]
+     ]
+    ],
+    "thick_m": 1.4,
+    "high_m": 0.5
+   }
+  },
+  {
+   "id": "street-hall",
+   "name": "Street Hall",
+   "drawn": 2025,
+   "survey": "Photographs of 2025 and about 1890",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_Hall,_at_Yale_University.jpg",
+   "note": "The Chapel Street porch and its neighbours come from two photographs of 2025. The campus side, with its hanging bay window and square tower, comes from one of about 1890, so it may have changed. The campus door has steps in that photograph; their height is estimated, and they stop the chair. The High Street and north sides are guessed. The sculpture outside is modern art, so it is left out.",
+   "check": {
+    "what": "tower on High Street above the ground; the model was fitted to this",
+    "drawn_m": null,
+    "measured_2023_m": 25.1
+   },
+   "base": 13.19,
+   "middle": [
+    -134,
+    -34
+   ],
+   "outline": null,
+   "clears": [
+    -152.4,
+    -51,
+    -115.5,
+    -17
+   ],
+   "replaces": [],
+   "steps": null,
+   "takes": {
+    "from": "b-289681-205168",
+    "rect": [
+     -152.4,
+     -52,
+     -115,
+     -15
+    ]
+   },
+   "rails": {
+    "lines": [
+     [
+      [
+       -115.6,
+       -42.2
+      ],
+      [
+       -115.6,
+       -38.8
+      ]
+     ]
+    ],
+    "thick_m": 1.9,
+    "high_m": 0.9
+   }
+  },
+  {
+   "id": "shubert-theater",
+   "name": "Shubert Theatre",
+   "drawn": 2024,
+   "survey": "a photograph of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:Shubert_Theatre_(New_Haven)_(54106346114).jpg",
+   "note": "The lobby front was scaled from the photograph, with its corners placed by the state's outline and the 2023 heights. How far the glass stands back under the roof band (1.7 m) is a guess. The old brick theater behind hardly shows: its blocks follow the state's outlines and heights. The low part beside the garage is not in the state's building outlines, but the photograph and the 2023 heights both show it. The raised walk beside the Taft and its steps are in both too. The sign, screen, posters and lettering are left blank. No step-free entrance was looked up or is claimed.",
+   "check": {
+    "what": "top of the tall stair beside the Taft, above the ground",
+    "drawn_m": null,
+    "measured_2023_m": 17.9
+   },
+   "base": 12.2,
+   "middle": [
+    14.5,
+    92
+   ],
+   "outline": [
+    [
+     21.9,
+     77.5
+    ],
+    [
+     21.9,
+     81.9
+    ],
+    [
+     17.79,
+     86.55
+    ],
+    [
+     17.34,
+     86.16
+    ],
+    [
+     13.7,
+     90.28
+    ],
+    [
+     14.15,
+     90.67
+    ],
+    [
+     10.67,
+     94.61
+    ],
+    [
+     8.5,
+     94.5
+    ],
+    [
+     7.7,
+     94.6
+    ],
+    [
+     7.7,
+     104.3
+    ],
+    [
+     8.3,
+     104.3
+    ],
+    [
+     8.3,
+     112.3
+    ],
+    [
+     33.5,
+     112.3
+    ],
+    [
+     33.5,
+     114.4
+    ],
+    [
+     58.9,
+     114.4
+    ],
+    [
+     58.9,
+     101.8
+    ],
+    [
+     61,
+     101.8
+    ],
+    [
+     61,
+     95.3
+    ],
+    [
+     60.6,
+     89.8
+    ],
+    [
+     60.5,
+     77.3
+    ],
+    [
+     28,
+     77.4
+    ]
+   ],
+   "clears": [
+    7.4,
+    77.2,
+    58.6,
+    114.6
+   ],
+   "paved": [
+    [
+     [
+      21.9,
+      79
+     ],
+     [
+      19.5,
+      81.2
+     ],
+     [
+      8.2,
+      94.5
+     ],
+     [
+      9,
+      96.5
+     ],
+     [
+      22.5,
+      83.5
+     ]
+    ]
+   ],
+   "replaces": [
+    "b-289810-204958",
+    "b-289821-204970",
+    "b-289839-204955",
+    "b-289825-204961",
+    "b-289819-204961",
+    "b-289836-204946",
+    "b-289825-204952",
+    "b-289821-204947",
+    "b-289826-204934",
+    "b-289833-204941"
+   ],
+   "steps": [
+    [
+     7.5,
+     74.35
+    ],
+    [
+     21.9,
+     74.35
+    ],
+    [
+     21.9,
+     76.45
+    ],
+    [
+     7.5,
+     76.45
+    ]
+   ],
+   "steps_high_m": 0.9
+  },
+  {
+   "id": "palace-theater",
+   "name": "Palace Theater",
+   "drawn": 2024,
+   "survey": "photographs of 1926 (CharmaineZoe's Marvelous Melange, CC BY 2.0) and 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:College_Street_Music_Hall_-_New_Haven_(54105136442).jpg",
+   "note": "The entrance, canopy and first row of windows were scaled from the photograph of 2024. The rows above it follow a photograph of 1926 and the count of 27 windows in the state's record of 1984, spaced to fill the height measured in 2023. The front was altered about 1950, and the curved top of 1926 is not in the 2023 heights. The entrance stands back 2.8 m, which is a guess, and so are the shop fronts. The sides and back are plain brick on the state's outlines. The canopy, posters and lettering are blank. The chair can pass under the canopy.",
+   "check": {
+    "what": "top of the front, above the ground",
+    "drawn_m": null,
+    "measured_2023_m": 17.9
+   },
+   "base": 12.2,
+   "middle": [
+    -14,
+    86
+   ],
+   "outline": null,
+   "clears": [
+    -24,
+    58,
+    -12.3,
+    114
+   ],
+   "passages": [
+    [
+     -15.0,
+     79.6,
+     -12.0,
+     92.4
+    ]
+   ],
+   "replaces": [
+    "b-289780-204985",
+    "b-289785-205012",
+    "b-289781-205005",
+    "b-289776-204996",
+    "b-289772-204994",
+    "b-289754-204986",
+    "b-289753-204970"
+   ],
+   "steps": null
+  },
+  {
+   "id": "100-college",
+   "name": "100 College Street",
+   "drawn": 2025,
+   "survey": "photographs of 2025 (Kenneth C. Zirkel, CC BY-SA 4.0, for measuring only, and Wobbanight, CC0)",
+   "page": "https://commons.wikimedia.org/wiki/Category:100_College_Street",
+   "note": "The folded front was placed by the 2023 heights, which show where its edge runs, and its floors were counted in the photograph. The entrance under the canopy stands back about 5 m from the canopy's edge, which is a guess. The south and west sides are guessed from the north side. Signs are left blank.",
+   "check": {
+    "what": "top of the tower's north corner, above the ground",
+    "drawn_m": null,
+    "measured_2023_m": 62.5
+   },
+   "base": 10.0,
+   "middle": [
+    -28,
+    424
+   ],
+   "outline": null,
+   "clears": [
+    -60,
+    398,
+    -19,
+    450
+   ],
+   "passages": [
+    [
+     -21.5,
+     403.8,
+     -16.2,
+     427
+    ]
+   ],
+   "replaces": [
+    "b-289585-204709"
+   ],
+   "steps": null
+  },
+  {
+   "id": "101-college",
+   "name": "101 College Street",
+   "drawn": 2025,
+   "survey": "photographs of 2024 (ajay_suresh, CC BY 2.0) and 2025 (Kenneth C. Zirkel, CC BY-SA 4.0, for measuring only, and Wobbanight, CC0)",
+   "page": "https://commons.wikimedia.org/wiki/Category:101_College_Street",
+   "note": "The state's outline is up to 5 m away from the walls in the 2023 heights, so the walls follow the heights: the side along College Street stands 4 to 5 m closer to the street than the outline says. The floors and the open corner were read from the photographs. Which clay-panel windows are wide on each floor, the depth of the open corner, and the south side are guesses. The steps from the boulevard, their railing and the level way in from College Street are in the photographs and the ground heights. The two enclosed footbridges the builder mentions are left out, because the 2023 heights do not show them. Signs are left blank.",
+   "check": {
+    "what": "top of the glass block at the corner, above the ground",
+    "drawn_m": null,
+    "measured_2023_m": 47.6
+   },
+   "base": 9.4,
+   "middle": [
+    30,
+    428
+   ],
+   "outline": [
+    [
+     19.3,
+     404.45
+    ],
+    [
+     19.3,
+     415.8
+    ],
+    [
+     17.5,
+     415.8
+    ],
+    [
+     17.5,
+     423.8
+    ],
+    [
+     11.92,
+     423.8
+    ],
+    [
+     13.33,
+     459.1
+    ],
+    [
+     97.8,
+     467
+    ],
+    [
+     98.6,
+     463.1
+    ],
+    [
+     106.9,
+     434
+    ],
+    [
+     113.2,
+     434
+    ],
+    [
+     113.5,
+     415
+    ]
+   ],
+   "clears": [
+    11,
+    403.5,
+    97,
+    467.5
+   ],
+   "paved": [
+    [
+     [
+      15.4,
+      405.5
+     ],
+     [
+      19.6,
+      405.5
+     ],
+     [
+      19.6,
+      416
+     ],
+     [
+      17.7,
+      416
+     ],
+     [
+      17.7,
+      424
+     ],
+     [
+      11.5,
+      424
+     ],
+     [
+      11.2,
+      412
+     ],
+     [
+      15.4,
+      412
+     ]
+    ]
+   ],
+   "replaces": [
+    "b-289645-204646",
+    "b-289650-204657",
+    "b-289651-204666",
+    "b-289678-204644",
+    "b-289704-204625"
+   ],
+   "steps": [
+    [
+     15.4,
+     402.3
+    ],
+    [
+     19.2,
+     402.3
+    ],
+    [
+     19.2,
+     405.9
+    ],
+    [
+     15.4,
+     405.9
+    ]
+   ],
+   "steps_high_m": 0.02,
+   "rails": {
+    "thick_m": 0.3,
+    "high_m": 1.03,
+    "lines": [
+     [
+      [
+       16.77,
+       405.9
+      ],
+      [
+       16.77,
+       411.8
+      ]
+     ],
+     [
+      [
+       12.7,
+       416.9
+      ],
+      [
+       13.5,
+       416.9
+      ]
+     ],
+     [
+      [
+       13.1,
+       416.5
+      ],
+      [
+       13.1,
+       417.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sterling-hall",
+   "name": "Sterling Hall of Medicine",
+   "street": "cedar",
+   "drawn": 2024,
+   "survey": "photographs of 2007 and 2012 (Raf2016, CC BY-SA 4.0, for measuring only), 2024 (ajay_suresh, CC BY 2.0) and 2025 (Wobbanight, CC0)",
+   "page": "https://commons.wikimedia.org/wiki/Category:Yale_School_of_Medicine",
+   "note": "a and v run along and across Cedar Street, from Congress Avenue, and heights are above the road. The plan comes from the state's outline and the 2023 aerial photo, the heights from the 2023 surface heights and the photographs, which agree to about 30 cm. The curved front, porch, dome, arches and forecourt are in the photographs. The ramp beside the arch towards York Street is in the photograph of 2012, the aerial photo of 2023 and the 2023 ground heights: it climbs about 60 cm in 8.7 m. Nothing here says who may use it, or whether the doors open. Six windows of the wing towards York Street are in the photograph of 2024: the rest of that wing, its ground floor, and nearly all of the wing towards Congress Avenue repeat them and are guessed. The back is guessed. All colours are guessed. The names in the stone and on the arches, and the signs, are left out.",
+   "check": {
+    "what": "top of the lantern's weather vane, above the road",
+    "drawn_m": null,
+    "measured_2023_m": 33.3
+   },
+   "base": 12.03,
+   "middle": [
+    150.3,
+    22.0
+   ],
+   "outline": [
+    [
+     199.4,
+     11.75
+    ],
+    [
+     174.8,
+     11.75
+    ],
+    [
+     174.8,
+     11.2
+    ],
+    [
+     166.08,
+     11.21
+    ],
+    [
+     165.61,
+     12.88
+    ],
+    [
+     164.8,
+     14.83
+    ],
+    [
+     163.74,
+     16.66
+    ],
+    [
+     162.46,
+     18.34
+    ],
+    [
+     160.96,
+     19.84
+    ],
+    [
+     159.28,
+     21.12
+    ],
+    [
+     157.3,
+     22.26
+    ],
+    [
+     157.3,
+     22.3
+    ],
+    [
+     143.3,
+     22.3
+    ],
+    [
+     143.3,
+     22.26
+    ],
+    [
+     141.32,
+     21.12
+    ],
+    [
+     139.64,
+     19.84
+    ],
+    [
+     138.14,
+     18.34
+    ],
+    [
+     136.86,
+     16.66
+    ],
+    [
+     135.8,
+     14.83
+    ],
+    [
+     134.99,
+     12.88
+    ],
+    [
+     134.52,
+     11.21
+    ],
+    [
+     125.8,
+     11.2
+    ],
+    [
+     125.8,
+     12.9
+    ],
+    [
+     122.5,
+     12.9
+    ],
+    [
+     122.5,
+     14.2
+    ],
+    [
+     88,
+     14.2
+    ],
+    [
+     88,
+     20
+    ],
+    [
+     92.1,
+     20
+    ],
+    [
+     92.1,
+     23.3
+    ],
+    [
+     104.3,
+     23.3
+    ],
+    [
+     104.3,
+     30.9
+    ],
+    [
+     118,
+     31
+    ],
+    [
+     119.6,
+     32.7
+    ],
+    [
+     123.7,
+     26.6
+    ],
+    [
+     125.8,
+     27.6
+    ],
+    [
+     131.6,
+     31.1
+    ],
+    [
+     141.9,
+     37.8
+    ],
+    [
+     140,
+     40.5
+    ],
+    [
+     143,
+     42.5
+    ],
+    [
+     154.7,
+     38.1
+    ],
+    [
+     153.8,
+     35.7
+    ],
+    [
+     163.6,
+     31.9
+    ],
+    [
+     174.8,
+     27.4
+    ],
+    [
+     174.8,
+     27.8
+    ],
+    [
+     199.4,
+     27.8
+    ]
+   ],
+   "clears": [
+    125.6,
+    8.0,
+    175.0,
+    22.3
+   ],
+   "takes": {
+    "from": "b-289391-204616",
+    "rect": [
+     80,
+     -6,
+     199.5,
+     45
+    ]
+   },
+   "paved": [
+    [
+     [
+      140.6,
+      7.6
+     ],
+     [
+      160.0,
+      7.6
+     ],
+     [
+      159.7,
+      11.2
+     ],
+     [
+      158.55,
+      13.9
+     ],
+     [
+      156.95,
+      16.5
+     ],
+     [
+      156.95,
+      18.4
+     ],
+     [
+      143.65,
+      18.4
+     ],
+     [
+      143.65,
+      16.5
+     ],
+     [
+      142.05,
+      13.9
+     ],
+     [
+      140.9,
+      11.2
+     ]
+    ]
+   ],
+   "raised": [
+    {
+     "what": "the terrace and porch",
+     "kind": "concrete",
+     "outline_m": [
+      [
+       143.65,
+       18.35
+      ],
+      [
+       156.95,
+       18.35
+      ],
+      [
+       157.4,
+       19.0
+      ],
+      [
+       157.4,
+       22.45
+      ],
+      [
+       143.2,
+       22.45
+      ],
+      [
+       143.2,
+       19.0
+      ]
+     ],
+     "heights_m": [
+      [
+       135.3,
+       9.5,
+       0.81
+      ],
+      [
+       165.3,
+       9.5,
+       0.81
+      ],
+      [
+       150.3,
+       20,
+       0.92
+      ]
+     ]
+    },
+    {
+     "what": "the terrace and porch",
+     "kind": "concrete",
+     "outline_m": [
+      [
+       163.2,
+       9.2
+      ],
+      [
+       162.9,
+       11.2
+      ],
+      [
+       161.9,
+       14
+      ],
+      [
+       160.3,
+       16.5
+      ],
+      [
+       158.3,
+       18.5
+      ],
+      [
+       156.95,
+       19.3
+      ],
+      [
+       156.95,
+       22.4
+      ],
+      [
+       157.38,
+       22.42
+      ],
+      [
+       159.38,
+       21.27
+      ],
+      [
+       161.08,
+       19.97
+      ],
+      [
+       162.59,
+       18.46
+      ],
+      [
+       163.89,
+       16.76
+      ],
+      [
+       164.96,
+       14.91
+      ],
+      [
+       165.78,
+       12.94
+      ],
+      [
+       166.26,
+       11.25
+      ],
+      [
+       166.65,
+       11.3
+      ],
+      [
+       166.65,
+       9.2
+      ]
+     ],
+     "heights_m": [
+      [
+       135.3,
+       9.5,
+       0.81
+      ],
+      [
+       165.3,
+       9.5,
+       0.81
+      ],
+      [
+       150.3,
+       20,
+       0.92
+      ]
+     ]
+    },
+    {
+     "what": "the terrace and porch",
+     "kind": "concrete",
+     "outline_m": [
+      [
+       137.7,
+       11.3
+      ],
+      [
+       138.7,
+       14
+      ],
+      [
+       140.3,
+       16.5
+      ],
+      [
+       142.3,
+       18.5
+      ],
+      [
+       143.65,
+       19.3
+      ],
+      [
+       143.65,
+       22.4
+      ],
+      [
+       143.22,
+       22.42
+      ],
+      [
+       141.22,
+       21.27
+      ],
+      [
+       139.52,
+       19.97
+      ],
+      [
+       138.01,
+       18.46
+      ],
+      [
+       136.71,
+       16.76
+      ],
+      [
+       135.64,
+       14.91
+      ],
+      [
+       134.82,
+       12.94
+      ],
+      [
+       134.34,
+       11.25
+      ]
+     ],
+     "heights_m": [
+      [
+       135.3,
+       9.5,
+       0.81
+      ],
+      [
+       165.3,
+       9.5,
+       0.81
+      ],
+      [
+       150.3,
+       20,
+       0.92
+      ]
+     ]
+    },
+    {
+     "what": "the ramp",
+     "kind": "concrete",
+     "outline_m": [
+      [
+       175.233,
+       9.437
+      ],
+      [
+       174.967,
+       8.063
+      ],
+      [
+       166.6,
+       9.713
+      ],
+      [
+       166.6,
+       11.087
+      ]
+     ],
+     "heights_m": [
+      [
+       175.1,
+       8.75,
+       0.176
+      ],
+      [
+       166.733,
+       11.087,
+       0.827
+      ],
+      [
+       166.467,
+       9.713,
+       0.812
+      ]
+     ]
+    },
+    {
+     "what": "a planting bed",
+     "kind": "grass",
+     "outline_m": [
+      [
+       160.0,
+       8.1
+      ],
+      [
+       159.7,
+       11.2
+      ],
+      [
+       158.55,
+       13.9
+      ],
+      [
+       156.95,
+       16.5
+      ],
+      [
+       156.95,
+       19.3
+      ],
+      [
+       158.3,
+       18.5
+      ],
+      [
+       160.3,
+       16.5
+      ],
+      [
+       161.9,
+       14
+      ],
+      [
+       162.9,
+       11.2
+      ],
+      [
+       163.2,
+       8.1
+      ]
+     ],
+     "heights_m": [
+      [
+       135.3,
+       9,
+       0.7
+      ],
+      [
+       165.3,
+       9,
+       0.7
+      ],
+      [
+       150.3,
+       16,
+       0.75
+      ]
+     ]
+    },
+    {
+     "what": "a planting bed",
+     "kind": "grass",
+     "outline_m": [
+      [
+       140.6,
+       8.1
+      ],
+      [
+       140.9,
+       11.2
+      ],
+      [
+       142.05,
+       13.9
+      ],
+      [
+       143.65,
+       16.5
+      ],
+      [
+       143.65,
+       19.3
+      ],
+      [
+       142.3,
+       18.5
+      ],
+      [
+       140.3,
+       16.5
+      ],
+      [
+       138.7,
+       14
+      ],
+      [
+       137.7,
+       11.2
+      ],
+      [
+       137.4,
+       8.1
+      ]
+     ],
+     "heights_m": [
+      [
+       135.3,
+       9,
+       0.7
+      ],
+      [
+       165.3,
+       9,
+       0.7
+      ],
+      [
+       150.3,
+       16,
+       0.75
+      ]
+     ]
+    },
+    {
+     "what": "the middle bed",
+     "kind": "grass",
+     "outline_m": [
+      [
+       152.9,
+       7.9
+      ],
+      [
+       153.9,
+       8.8
+      ],
+      [
+       153.9,
+       10.6
+      ],
+      [
+       152.9,
+       11.5
+      ],
+      [
+       147.7,
+       11.5
+      ],
+      [
+       146.7,
+       10.6
+      ],
+      [
+       146.7,
+       8.8
+      ],
+      [
+       147.7,
+       7.9
+      ]
+     ],
+     "heights_m": [
+      [
+       147.3,
+       9,
+       0.58
+      ],
+      [
+       153.3,
+       9,
+       0.58
+      ],
+      [
+       150.3,
+       11,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "replaces": [],
+   "steps": [
+    [
+     143.65,
+     17.0
+    ],
+    [
+     156.95,
+     17.0
+    ],
+    [
+     156.95,
+     18.38
+    ],
+    [
+     143.65,
+     18.38
+    ]
+   ],
+   "steps_high_m": 0.92,
+   "rails": {
+    "thick_m": 0.16,
+    "high_m": 1.0,
+    "lines": [
+     [
+      [
+       160.0,
+       8.1
+      ],
+      [
+       159.7,
+       11.2
+      ],
+      [
+       158.55,
+       13.9
+      ],
+      [
+       156.95,
+       16.5
+      ],
+      [
+       156.95,
+       19.3
+      ]
+     ],
+     [
+      [
+       140.6,
+       8.1
+      ],
+      [
+       140.9,
+       11.2
+      ],
+      [
+       142.05,
+       13.9
+      ],
+      [
+       143.65,
+       16.5
+      ],
+      [
+       143.65,
+       19.3
+      ]
+     ],
+     [
+      [
+       160.0,
+       8.05
+      ],
+      [
+       163.2,
+       8.05
+      ]
+     ],
+     [
+      [
+       140.6,
+       8.05
+      ],
+      [
+       137.4,
+       8.05
+      ]
+     ],
+     [
+      [
+       163.2,
+       8.1
+      ],
+      [
+       162.9,
+       11.2
+      ],
+      [
+       161.9,
+       14
+      ],
+      [
+       160.3,
+       16.5
+      ],
+      [
+       158.3,
+       18.5
+      ],
+      [
+       156.95,
+       19.3
+      ]
+     ],
+     [
+      [
+       137.4,
+       8.1
+      ],
+      [
+       137.7,
+       11.2
+      ],
+      [
+       138.7,
+       14
+      ],
+      [
+       140.3,
+       16.5
+      ],
+      [
+       142.3,
+       18.5
+      ],
+      [
+       143.65,
+       19.3
+      ]
+     ],
+     [
+      [
+       152.9,
+       7.9
+      ],
+      [
+       153.9,
+       8.8
+      ],
+      [
+       153.9,
+       10.6
+      ],
+      [
+       152.9,
+       11.5
+      ],
+      [
+       147.7,
+       11.5
+      ],
+      [
+       146.7,
+       10.6
+      ],
+      [
+       146.7,
+       8.8
+      ],
+      [
+       147.7,
+       7.9
+      ],
+      [
+       152.9,
+       7.9
+      ]
+     ],
+     [
+      [
+       163.2,
+       8.05
+      ],
+      [
+       166.5,
+       8.05
+      ]
+     ],
+     [
+      [
+       166.5,
+       8.05
+      ],
+      [
+       166.5,
+       9.7
+      ]
+     ],
+     [
+      [
+       163.2,
+       9.3
+      ],
+      [
+       166.5,
+       9.3
+      ]
+     ],
+     [
+      [
+       137.4,
+       8.05
+      ],
+      [
+       134.1,
+       8.05
+      ]
+     ],
+     [
+      [
+       134.1,
+       8.05
+      ],
+      [
+       134.1,
+       11.1
+      ]
+     ],
+     [
+      [
+       137.7,
+       11.35
+      ],
+      [
+       134.4,
+       11.35
+      ]
+     ],
+     [
+      [
+       174.957,
+       8.014
+      ],
+      [
+       166.457,
+       9.664
+      ]
+     ],
+     [
+      [
+       175.243,
+       9.486
+      ],
+      [
+       166.743,
+       11.136
+      ]
+     ],
+     [
+      [
+       144.55,
+       18.92
+      ],
+      [
+       145.65,
+       18.92
+      ]
+     ],
+     [
+      [
+       145.1,
+       18.37
+      ],
+      [
+       145.1,
+       19.47
+      ]
+     ],
+     [
+      [
+       147.95,
+       18.92
+      ],
+      [
+       149.05,
+       18.92
+      ]
+     ],
+     [
+      [
+       148.5,
+       18.37
+      ],
+      [
+       148.5,
+       19.47
+      ]
+     ],
+     [
+      [
+       151.55,
+       18.92
+      ],
+      [
+       152.65,
+       18.92
+      ]
+     ],
+     [
+      [
+       152.1,
+       18.37
+      ],
+      [
+       152.1,
+       19.47
+      ]
+     ],
+     [
+      [
+       154.95,
+       18.92
+      ],
+      [
+       156.05,
+       18.92
+      ]
+     ],
+     [
+      [
+       155.5,
+       18.37
+      ],
+      [
+       155.5,
+       19.47
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "anlyan-center",
+   "name": "The Anlyan Center",
+   "street": "cedar",
+   "drawn": 2024,
+   "survey": "photograph of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Anlyan_Center_-_Yale_School_of_Medicine_(54106458045).jpg",
+   "note": "a and v run along and across Cedar Street, from Congress Avenue, and heights are above the paving at the entrance. The end of the tower towards Cedar Street, the first bays of its tan side, the three-storey brick wing, the glass entrance and the stone screen are in the photograph of 2024. Widths come from the state's outline and the 2023 heights. The stone screen, the planting beds and their height come from the 2023 heights, with the 2023 aerial photo for the beds. The short steps from Congress Avenue are in the photograph and the ground heights: their width is guessed. The two plant pots are in the photograph too. The way in from the corner is level in both. Nothing here says who may use it, or whether the doors open. The ends towards Howard Avenue and Gilbert Street follow the 2011 aerial photograph (Emilie Foyer, CC BY-SA 3.0, for measuring only): red brick with pink stripes, a pale band at 22 m, pale stone above, and the chimneys, which are in the 2023 heights too. The low building and the walls of the loading yard on Gilbert Street come from the 2023 heights and aerial photo, and what they are made of is guessed. The windows on Gilbert Street, the rest of the tan sides and the back are guessed, and so is every colour. The name on the screen and all signs are left out.",
+   "check": {
+    "what": "roof of the tower, above the paving",
+    "drawn_m": null,
+    "measured_2023_m": 34.7
+   },
+   "base": 11.6,
+   "foot": 2.8,
+   "middle": [
+    -24,
+    -30
+   ],
+   "outline": [
+    [
+     -49.49,
+     -16.64
+    ],
+    [
+     -46.86,
+     -17.59
+    ],
+    [
+     -46.32,
+     -16.08
+    ],
+    [
+     -45.28,
+     -16.45
+    ],
+    [
+     -44.78,
+     -15.04
+    ],
+    [
+     -43.55,
+     -15.48
+    ],
+    [
+     -43.15,
+     -14.35
+    ],
+    [
+     -32.42,
+     -18.2
+    ],
+    [
+     -31.67,
+     -19.95
+    ],
+    [
+     -29.78,
+     -20.63
+    ],
+    [
+     -29.2,
+     -23.0
+    ],
+    [
+     -30.5,
+     -26.8
+    ],
+    [
+     -24.5,
+     -29.2
+    ],
+    [
+     -9.8,
+     -29.2
+    ],
+    [
+     -9.9,
+     -62.4
+    ],
+    [
+     -65.7,
+     -62.4
+    ]
+   ],
+   "clears": [
+    -78,
+    -62.4,
+    -9.5,
+    -14
+   ],
+   "paved": [
+    [
+     [
+      -37,
+      -9
+     ],
+     [
+      -10.6,
+      -9
+     ],
+     [
+      -10.6,
+      -21.4
+     ],
+     [
+      -12.3,
+      -21.4
+     ],
+     [
+      -12.3,
+      -29.4
+     ],
+     [
+      -24.5,
+      -29.4
+     ],
+     [
+      -30.7,
+      -27
+     ],
+     [
+      -29,
+      -19
+     ],
+     [
+      -37,
+      -17
+     ]
+    ]
+   ],
+   "rides": [
+    [
+     [
+      -32,
+      -23.5
+     ],
+     [
+      -25,
+      -23.5
+     ],
+     [
+      -25,
+      -31
+     ],
+     [
+      -32,
+      -31
+     ]
+    ]
+   ],
+   "raised": [
+    {
+     "what": "a planting bed",
+     "kind": "grass",
+     "outline_m": [
+      [
+       -26.5,
+       -10.3
+      ],
+      [
+       -37.2,
+       -10.3
+      ],
+      [
+       -27.6,
+       -18.1
+      ]
+     ],
+     "heights_m": [
+      [
+       -26.5,
+       -10.3,
+       0.66
+      ],
+      [
+       -37.2,
+       -10.3,
+       0.6
+      ],
+      [
+       -27.6,
+       -18.1,
+       0.72
+      ]
+     ]
+    },
+    {
+     "what": "a planting bed",
+     "kind": "grass",
+     "outline_m": [
+      [
+       -10.6,
+       -20.4
+      ],
+      [
+       -11.0,
+       -13.6
+      ],
+      [
+       -22.2,
+       -21.1
+      ],
+      [
+       -22.5,
+       -22.2
+      ],
+      [
+       -12.5,
+       -24.9
+      ],
+      [
+       -12.45,
+       -21.3
+      ]
+     ],
+     "heights_m": [
+      [
+       -10.6,
+       -20.5,
+       0.66
+      ],
+      [
+       -11,
+       -13.6,
+       0.66
+      ],
+      [
+       -22,
+       -21,
+       0.72
+      ]
+     ]
+    }
+   ],
+   "replaces": [
+    "b-289378-204366",
+    "b-289374-204377",
+    "b-289363-204373",
+    "b-289358-204399",
+    "b-289371-204352",
+    "b-289375-204355",
+    "b-289382-204361",
+    "b-289391-204370",
+    "b-289397-204377",
+    "b-289401-204378",
+    "b-289409-204391",
+    "b-289412-204388",
+    "b-289419-204401",
+    "b-289328-204344",
+    "b-289337-204336",
+    "b-289346-204340",
+    "b-289350-204342",
+    "b-289358-204345",
+    "b-289328-204381",
+    "b-289321-204329",
+    "b-289338-204326"
+   ],
+   "steps": [
+    [
+     -12.2,
+     -28.9
+    ],
+    [
+     -12.2,
+     -21.4
+    ],
+    [
+     -10.7,
+     -21.4
+    ],
+    [
+     -10.7,
+     -28.9
+    ]
+   ],
+   "takes": {"from": "b-289385-204423", "rect": [-26, -62.35, -8.5, -28], "measure_again": true},
+   "yard_walls": {"why": "Walls round the loading yard on Gilbert Street, in the 2023 photo and heights", "high_m": 3.3, "thick_m": 0.4, "lines": [[[-84.47, -112.33], [-88.34, -123.37]], [[-94.01, -138.97], [-98.24, -151.05], [-94.37, -156.33]]]},
+   "steps_high_m": 0.6,
+   "rails": {
+    "thick_m": 0.36,
+    "high_m": 1.0,
+    "lines": [
+     [
+      [
+       -26.35,
+       -10.15
+      ],
+      [
+       -37.7,
+       -10.15
+      ],
+      [
+       -27.5,
+       -18.4
+      ],
+      [
+       -26.35,
+       -10.15
+      ]
+     ],
+     [
+      [
+       -22.6,
+       -22.1
+      ],
+      [
+       -12.35,
+       -24.9
+      ],
+      [
+       -12.35,
+       -21.2
+      ],
+      [
+       -10.4,
+       -20.5
+      ],
+      [
+       -10.9,
+       -13.4
+      ],
+      [
+       -22.4,
+       -21.1
+      ],
+      [
+       -22.6,
+       -22.1
+      ]
+     ],
+     [
+      [
+       -23.68,
+       -22.78
+      ],
+      [
+       -22.04,
+       -23.24
+      ]
+     ],
+     [
+      [
+       -23.57,
+       -22.4
+      ],
+      [
+       -21.93,
+       -22.85
+      ]
+     ],
+     [
+      [
+       -23.46,
+       -22.01
+      ],
+      [
+       -21.82,
+       -22.47
+      ]
+     ],
+     [
+      [
+       -20.45,
+       -23.68
+      ],
+      [
+       -17.8,
+       -24.42
+      ]
+     ],
+     [
+      [
+       -20.34,
+       -23.3
+      ],
+      [
+       -17.69,
+       -24.03
+      ]
+     ],
+     [
+      [
+       -20.23,
+       -22.91
+      ],
+      [
+       -17.58,
+       -23.65
+      ]
+     ],
+     [
+      [
+       -15.39,
+       -25.09
+      ],
+      [
+       -13.56,
+       -25.6
+      ]
+     ],
+     [
+      [
+       -15.28,
+       -24.71
+      ],
+      [
+       -13.45,
+       -25.22
+      ]
+     ],
+     [
+      [
+       -15.18,
+       -24.32
+      ],
+      [
+       -13.35,
+       -24.83
+      ]
+     ],
+     [
+      [
+       -11.83,
+       -26.08
+      ],
+      [
+       -10.09,
+       -26.57
+      ]
+     ],
+     [
+      [
+       -11.72,
+       -25.7
+      ],
+      [
+       -9.99,
+       -26.18
+      ]
+     ],
+     [
+      [
+       -11.61,
+       -25.31
+      ],
+      [
+       -9.88,
+       -25.8
+      ]
+     ],
+     [
+      [
+       -28.85,
+       -19.95
+      ],
+      [
+       -28.15,
+       -19.95
+      ]
+     ],
+     [
+      [
+       -28.5,
+       -20.3
+      ],
+      [
+       -28.5,
+       -19.599999999999998
+      ]
+     ],
+     [
+      [
+       -23.85,
+       -20.9
+      ],
+      [
+       -23.15,
+       -20.9
+      ]
+     ],
+     [
+      [
+       -23.5,
+       -21.25
+      ],
+      [
+       -23.5,
+       -20.549999999999997
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hospital-front",
+   "name": "The hospital's main front",
+   "street": "york",
+   "drawn": 2024,
+   "survey": "photograph of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:Yale_New_Haven_Hospital_(54106261403).jpg",
+   "note": "a and v run along and across York Street, from South Frontage Road, and heights are above the drive at the door. The two long wings, the eight-sided middle, the canopy, the low brick front on columns, and the low wall and fence round the planting are in the photograph of 2024. Widths come from the state's outline, heights from the 2023 heights. The planting's edge is in the 2023 aerial photo, and the length of its wall and fence is read from the photograph. The place of the four canopy columns, the columns under the brick front and the depth of the glass behind them are guessed. So are the sides that face South Frontage Road and the back, and every colour. The covered walkway beside York Street is seen only in part. The mapped drive is rideable up to the glass: a kerb there, if there is one, is not in any source. The name, signs and logos are left out.",
+   "check": {
+    "what": "top of the eight-sided middle, above the drive",
+    "drawn_m": null,
+    "measured_2023_m": 47.3
+   },
+   "base": 12.3,
+   "foot": 7.0,
+   "middle": [
+    76,
+    36
+   ],
+   "outline": [
+    [
+     78.5,
+     37.6
+    ],
+    [
+     86,
+     45.3
+    ],
+    [
+     100.9,
+     45.6
+    ],
+    [
+     108.3,
+     37.9
+    ],
+    [
+     108.5,
+     46.2
+    ],
+    [
+     78.5,
+     46.2
+    ]
+   ],
+   "clears": [
+    78.4,
+    37.5,
+    108.5,
+    46.2
+   ],
+   "road": [
+    [
+     [
+      78.9,
+      37.7
+     ],
+     [
+      107.8,
+      37.9
+     ],
+     [
+      100.9,
+      45.8
+     ],
+     [
+      86,
+      45.5
+     ]
+    ]
+   ],
+   "rides": [
+    [
+     [
+      66,
+      29.5
+     ],
+     [
+      117,
+      29.5
+     ],
+     [
+      108.5,
+      38.5
+     ],
+     [
+      101,
+      46.5
+     ],
+     [
+      86,
+      46.5
+     ],
+     [
+      78,
+      38.5
+     ]
+    ]
+   ],
+   "replaces": [
+    "b-289290-204762",
+    "b-289267-204755",
+    "b-289300-204771",
+    "b-289291-204728",
+    "b-289289-204723",
+    "b-289341-204770"
+   ],
+   "steps": null,
+   "rails": {
+    "thick_m": 0.45,
+    "high_m": 0.55,
+    "lines": [
+     [
+      [
+       104.9,
+       14.6
+      ],
+      [
+       102,
+       12.05
+      ],
+      [
+       92.3,
+       11.85
+      ],
+      [
+       84.2,
+       14.3
+      ],
+      [
+       82.95,
+       16.4
+      ]
+     ],
+     [
+      [
+       84.19999999999999,
+       39.3
+      ],
+      [
+       85.0,
+       39.3
+      ]
+     ],
+     [
+      [
+       84.6,
+       38.9
+      ],
+      [
+       84.6,
+       39.7
+      ]
+     ],
+     [
+      [
+       90.1,
+       39.3
+      ],
+      [
+       90.9,
+       39.3
+      ]
+     ],
+     [
+      [
+       90.5,
+       38.9
+      ],
+      [
+       90.5,
+       39.7
+      ]
+     ],
+     [
+      [
+       96.0,
+       39.3
+      ],
+      [
+       96.80000000000001,
+       39.3
+      ]
+     ],
+     [
+      [
+       96.4,
+       38.9
+      ],
+      [
+       96.4,
+       39.7
+      ]
+     ],
+     [
+      [
+       101.89999999999999,
+       39.3
+      ],
+      [
+       102.7,
+       39.3
+      ]
+     ],
+     [
+      [
+       102.3,
+       38.9
+      ],
+      [
+       102.3,
+       39.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "public-health",
+   "name": "The public health laboratory",
+   "street": "frontage",
+   "drawn": 2025,
+   "survey": "photograph of 2025 (Kenneth C. Zirkel, CC BY-SA 4.0, for measuring only), and aerial photographs of 2010 (YNHHEditor, CC BY-SA 3.0, for measuring only) and 2011 (Emilie Foyer, CC BY-SA 3.0, for measuring only)",
+   "page": "https://commons.wikimedia.org/wiki/File:Yale_School_of_Public_Health.jpg",
+   "note": "a and v run along and across South Frontage Road, from York Street, and heights are above the sidewalk. The long side towards the courtyard follows a street photograph of 2025: eight tall piers, flat stone panels, strips of stone boxes with six small square windows each, dark glass set back at street level, and a low wall. Its end towards College Street hangs over the glass there too. The eight piers are where the 2011 aerial photograph and the 2023 aerial photo have them. No source shows the side towards South Frontage Road from the street, so it repeats the courtyard side, which is a guess. The blank west end with five square panels is in the 2010 photograph. The colours are guessed. The photograph shows steps and what looks like a ramp to a door on the courtyard side. They are left out, because the ride does not go there. The walls that stop the chair are the state's outline, as before.",
+   "check": {
+    "what": "edge of the roof, above the sidewalk",
+    "drawn_m": null,
+    "measured_2023_m": 39.0
+   },
+   "base": 7.0,
+   "foot": 3.2,
+   "middle": [
+    219,
+    25
+   ],
+   "outline": null,
+   "clears": [
+    186,
+    13,
+    251,
+    37
+   ],
+   "replaces": [
+    "b-289547-204656",
+    "b-289516-204670"
+   ],
+   "steps": null
+  },
+  {
+   "id": "brady-laboratory",
+   "name": "The Brady Laboratory",
+   "street": "cedar",
+   "drawn": 1922,
+   "survey": "a book of the school from 1922 (no known copyright restrictions)",
+   "page": "https://commons.wikimedia.org/wiki/File:The_past,_present_and_future_of_the_Yale_University_School_of_Medicine_and_affiliated_clinical_institutions_-_including_the_New_Haven_Hospital,_the_New_Haven_Dispensary,_the_Connecticut_Training_(14778221784).jpg",
+   "note": "a and v run along and across Cedar Street, from Congress Avenue, and heights are above the sidewalk. The front is drawn as a photograph printed in 1922 shows it: nine bays in brick on a pale stone foot, with a heavy cornice and a brick storey above. Anything that changed after 1922 is not known. The length, the height of the roof edge and the sloping roof fit the 2023 heights. The photograph is black and white, so every colour is guessed. How far the windows stand from each other, the fourth row of windows at the end, the back and the plant on the roof are guessed too. No step, ramp or door is drawn, because no source shows one. The walls that stop the chair are the state's outline, as before.",
+   "check": {
+    "what": "edge of the roof, above the sidewalk",
+    "drawn_m": null,
+    "measured_2023_m": 13.3
+   },
+   "base": 11.9,
+   "middle": [
+    32,
+    -21
+   ],
+   "outline": null,
+   "clears": [
+    14.5,
+    -29.5,
+    49.5,
+    -13.4
+   ],
+   "replaces": [
+    "b-289392-204477"
+   ],
+   "steps": null
+  },
+  {
+   "id": "rudolph-hall",
+   "name": "Rudolph Hall and the Loria Center",
+   "drawn": 2025,
+   "survey": "photographs of 2024 (ajay_suresh, CC BY 2.0) and April 2025 (Kenneth C. Zirkel, CC BY-SA 4.0, for measuring only)",
+   "page": "https://commons.wikimedia.org/wiki/Category:Yale_Art_and_Architecture_Building",
+   "note": "a and v run along and across Chapel Street, from College Street, and minus v is north. The plan comes from the state's outlines, the 2023 surface heights and the aerial photo. The York Street side, and the end on Chapel Street, are in the two photographs. The steps between the two halves of Rudolph Hall are in the photographs, and they stop the chair. No photograph shows a ramp there, which does not mean that there is none. The doors of the Loria Center look level with the sidewalk. The planter that the bicycles stand against is in the photographs; its depth is read from the heights. Most of the long Chapel Street side is seen at a slant, so its floors are approximate. The backs, the west tower and the north side of the Loria Center are guessed apart from their heights. All colours are guessed. Names, banners and signs are left out.",
+   "check": {"what": "top of the tower north of the steps, above York Street", "drawn_m": null, "measured_2023_m": 32.4},
+   "base": 13.0,
+   "middle": [-305, -20],
+   "outline": null,
+   "clears": [-331, -57, -292, 6.2],
+   "replaces": ["b-289574-205199", "b-289569-205218", "b-289579-205213", "b-289590-205215", "b-289567-205228", "b-289556-205217", "b-289549-205218", "b-289600-205237", "b-289586-205245", "b-289585-205249", "b-289577-205244"],
+   "yard_walls": {"why": "The low concrete wall along Chapel Street, in the 2024 photograph and the 2023 aerial photo.", "thick_m": 0.4, "high_m": 1.9, "lines": [[[-304.9, 1.8], [-324.0, 5.65]]]},
+   "steps": [[-292.4, -28.9], [-292.4, -21.2], [-298.5, -21.2], [-304, -24.8], [-304, -28.9]],
+   "steps_high_m": 1.0,
+   "rails": {"thick_m": 2.6, "high_m": 2.3, "lines": [[[-297.2, -17.5], [-297.2, -7.6]]]}
+  },
+  {
+   "id": "repertory-theatre",
+   "name": "The Repertory Theatre, once a church",
+   "drawn": 2024,
+   "survey": "photograph of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:Yale_Repertory_Theatre_(54105136652).jpg",
+   "note": "a and v run along and across Chapel Street, from College Street, and minus v is north. The front on Chapel Street is in the photograph of 2024. Widths come from the state's outlines and heights from the 2023 surface heights, which agree with the photograph to about 10 cm on the roof. The porch steps are in the photograph and the aerial photo, and they stop the chair; there are about eight, and their exact number is estimated. The two or three steps at the doors on each side are in the photograph too. The ground in front is brick paving in that photograph and in the aerial photo, though the state's map leaves it blank. A small door between the porch and the square tower looks level, and nothing here says who may use it. The long sides, the back and the west face of the tower are guessed apart from their heights. All colours are guessed. The banners, posters and name are left out.",
+   "check": {"what": "ridge of the main roof, above the sidewalk", "drawn_m": null, "measured_2023_m": 23.1},
+   "base": 13.2,
+   "middle": [-259, 36],
+   "outline": null,
+   "clears": [-270.5, 18.3, -247, 56.5],
+   "replaces": ["b-289597-205130", "b-289594-205144", "b-289594-205162", "b-289604-205161", "b-289580-205142"],
+   "paved": [[[-272.4, 13.6], [-246.6, 13.6], [-246.6, 21.8], [-272.4, 21.8]]],
+   "yard_walls": {"why": "The buttresses at three corners of the square tower, in the 2024 photograph. They stand a little outside the outline in the state's map.", "thick_m": 1.7, "high_m": 2.0, "lines": [[[-270.95, 21.15], [-269.25, 21.15]], [[-266.15, 21.15], [-264.45, 21.15]], [[-270.95, 25.95], [-269.25, 25.95]]]},
+   "steps": [[-261.05, 15.9], [-255.55, 15.9], [-255.55, 19.0], [-261.05, 19.0]],
+   "steps_high_m": 1.45,
+   "rails": {"thick_m": 0.95, "high_m": 0.6, "lines": [[[-269.45, 20.32], [-265.95, 20.32]], [[-252.05, 21.02], [-249.35, 21.02]]]}
+  },
+  {
+   "id": "art-gallery",
+   "name": "The art gallery",
+   "drawn": 2024,
+   "survey": "two photographs of 2024 (ajay_suresh, CC BY 2.0)",
+   "page": "https://commons.wikimedia.org/wiki/File:Yale_University_Art_Gallery_-_Louis_Kahn_(54106261603).jpg",
+   "note": "a and v run along and across Chapel Street, from College Street, and minus v is north. The glass and brick part at York Street and the Chapel Street front of the older part are in the photographs. Widths come from the state's outline, heights from the 2023 surface heights. The entrance between them, the courtyard side, most of the High Street side of the old tower and the whole back are guessed. The bridge over High Street is in the state's outline and the heights, and its arch shows small in a photograph of 2023: its width and its four pairs of windows are guessed. The game's ride does not go under it, because High Street is not built yet. All colours are guessed. The carved panels are plain blocks, and the sculpture, banners and names are left out.",
+   "check": {"what": "roof of the old tower at High Street, above Chapel Street", "drawn_m": null, "measured_2023_m": 28.3},
+   "base": 13.2,
+   "middle": [-225, -20],
+   "outline": null,
+   "clears": [-269.9, -38.6, -151.6, -8.6],
+   "replaces": ["b-289681-205168"],
+   "steps": null
+  },
+  {
+   "id": "harkness-tower",
+   "name": "Harkness Tower",
+   "drawn": 2023,
+   "survey": "photographs of 2006 (Ragesoss, public domain), 2011 (Carol M. Highsmith, public domain) and 2023 (Z3lvs, CC0)",
+   "page": "https://commons.wikimedia.org/wiki/Category:Harkness_Tower",
+   "note": "a and v run along and across Chapel Street, from College Street, and minus v is north. The levels come from the photograph of 2006, which shows the tower over the roofs, fitted to the 2023 surface heights. The top is 70 m above the ground in those heights, while the figure usually published is 216 feet, about 66 m. The game follows the measured one. The windows, balconies and crown are simplified. The statues are left out and the clock always shows three. The lowest 23 m are guessed, because roofs and trees hide them in the photographs. All colours are guessed.",
+   "check": {"what": "top of the highest spike, above the ground", "drawn_m": null, "measured_2023_m": 70.0},
+   "base": 13.6,
+   "middle": [-172.6, -172.2],
+   "outline": null,
+   "clears": [-176, -176, -169, -168.5],
+   "replaces": ["b-289773-205286"],
+   "steps": null
+  }
+ ]
+}

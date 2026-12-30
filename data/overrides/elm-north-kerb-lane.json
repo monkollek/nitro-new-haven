@@ -1,0 +1,34 @@
+{
+ "id": "override-elm-north-kerb-lane",
+ "where": "North side of Elm Street, College Street to Temple Street",
+ "why": "The state's paved surfaces stop the road about 2 m short of the sidewalk here. Lidar shows the gutter at the far edge of that strip, the city's parking meters stand along it, and cars are parked on it in the state's 2023 aerial photo. So it is road.",
+ "date": "2026-12-25",
+ "status": "mapped",
+ "kind": "road",
+ "outline_m": [
+  [
+   -71.98,
+   -161.32
+  ],
+  [
+   -66.61,
+   -158.64
+  ],
+  [
+   40.61,
+   -98.35
+  ],
+  [
+   42.49,
+   -95.57
+  ],
+  [
+   41.5,
+   -93.83
+  ],
+  [
+   -73.55,
+   -158.53
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "override-mlk-bridge",
+ "kind": "bridge",
+ "where": "Reverend Dr Martin Luther King Jr Boulevard, about 90 m west of College Street",
+ "why": "The state's paved surfaces give a strip across the boulevard to a building, and the road goes on at both sides of it. So the building crosses above the road here. How high above is our guess.",
+ "date": "2026-12-27",
+ "status": "mapped",
+ "underside_height_m": 5.2,
+ "underside_status": "guessed",
+ "outline_m": [
+  [
+   -487.89,
+   357.52
+  ],
+  [
+   -483.44,
+   360.02
+  ],
+  [
+   -489.35,
+   370.53
+  ],
+  [
+   -493.79,
+   368.03
+  ]
+ ]
+}
